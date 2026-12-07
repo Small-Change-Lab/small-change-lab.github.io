@@ -3,128 +3,110 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Small Change Lab — small habits, explained by science</title>
-<meta name="description" content="Short animated explainers on money, mind, body and readiness habits, with cited sources. Free 30-day habit tracker.">
-<link rel="icon" href="assets/dp.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Instrument+Sans:wght@400;600&display=swap">
-<link rel="stylesheet" href="styles.css?v=11">
-<script src="https://www.google.com/recaptcha/api.js" async defer></script>
+<title>Buhay Maralita — a life sim of a Manila slum · Small Change Lab</title>
+<meta name="description" content="Buhay Maralita is a life simulation of an urban poor community in Metro Manila. Every resident has a name. Help them, or let it be. Coming to Android.">
+<meta property="og:title" content="Buhay Maralita — Every life has a name.">
+<meta property="og:description" content="A life simulation of a Manila informal settlement, built on Philippine data. Coming to Android.">
+<meta property="og:image" content="https://smallchangelab.kenywil.com/assets/buhay/poster.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0c0d11">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="preload" href="assets/buhay/fonts/Bungee-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css?v=20">
 </head>
 <body class="home">
-<header class="hero">
-  <nav class="topbar wrap" aria-label="Main">
+
+<header class="topbar">
+  <div class="wrap bar">
     <a class="wordmark" href="./"><span class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Small Change Lab</a>
-    <span class="navlinks"><a href="#pillars">Pillars</a><a href="#series">Series</a><a href="#tracker">Tracker</a></span>
-    <span class="topsocial" aria-label="Watch"><a href="https://www.youtube.com/@small_change_lab" rel="noopener" target="_blank">YouTube</a><a href="https://www.tiktok.com/@small_change_lab" rel="noopener" target="_blank">TikTok</a><a href="https://www.instagram.com/small_change_lab/" rel="noopener" target="_blank">Instagram</a></span>
-    <a class="btn btn-sm" href="#newsletter">Subscribe</a>
-  </nav>
-  <div class="wrap hero-body">
-    <div class="hero-text">
-      <p class="brand">Small Change Lab</p>
-      <h1>Small habits, explained by <mark class="hl">science</mark>, practiced in public.</h1>
-      <p class="lede">One small habit, one cited fact, one thing to try today. Animated Shorts on money, mind, body and being ready.</p>
-      <p class="ctas"><a class="btn" href="tracker.html">Use the free 30-day tracker</a> <a class="btn btn-ghost" href="assets/habit-tracker-30day.pdf">Printable PDF</a></p>
-      <p class="chips"><span>Watch:</span> <a class="chip" href="https://www.youtube.com/@small_change_lab" rel="noopener" target="_blank">YouTube</a> <a class="chip" href="https://www.tiktok.com/@small_change_lab" rel="noopener" target="_blank">TikTok</a> <a class="chip" href="https://www.instagram.com/small_change_lab/" rel="noopener" target="_blank">Instagram</a></p>
-    </div>
-    <div class="hero-art">
-      <img src="assets/dp.svg" alt="Inch, the paper-cutout snail mascot of Small Change Lab" width="120" height="120">
-    </div>
+    <nav class="navlinks" aria-label="Main"><a href="#game">The game</a><a href="#shots">Screenshots</a><a href="#data">Real data</a></nav>
   </div>
 </header>
 
 <main>
-<div class="wrap">
-<section class="how" aria-labelledby="h-h">
-  <p class="kicker">How it works</p>
-  <h2 id="h-h" class="visually-hidden">Every Short, in three small steps</h2>
-  <ol class="steps">
-    <li><span class="num n1">1</span><div><h3>One small habit</h3><p>Each Short focuses on a single everyday habit.</p></div></li>
-    <li><span class="num n2">2</span><div><h3>One cited fact</h3><p>A source card with a stated limit of the finding.</p></div></li>
-    <li><span class="num n3">3</span><div><h3>One thing to try today</h3><p>Something small enough to start right away.</p></div></li>
-  </ol>
-</section>
-
-<section id="pillars" aria-labelledby="p-h">
-  <p class="kicker">What we cover</p>
-  <h2 id="p-h">The four pillars</h2>
-  <div class="grid four">
-    <div class="pillar p-money"><h3><span class="badge" aria-hidden="true"></span>Money</h3><p>Spending, saving and small financial habits.</p><span class="tag">NOT FINANCIAL ADVICE</span></div>
-    <div class="pillar p-mind"><h3><span class="badge" aria-hidden="true"></span>Mind</h3><p>Focus, attention and how habits actually form.</p></div>
-    <div class="pillar p-body"><h3><span class="badge" aria-hidden="true"></span>Body</h3><p>Sleep, movement and everyday routines.</p><span class="tag">NOT MEDICAL ADVICE</span></div>
-    <div class="pillar p-ready"><h3><span class="badge" aria-hidden="true"></span>Ready</h3><p>Being prepared for ordinary emergencies.</p><span class="tag">FOLLOW LOCAL GUIDANCE</span></div>
+<section class="hero" id="game" aria-labelledby="g-h">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <p class="pill"><img src="assets/buhay/icon.png" alt="" width="28" height="28"> A new game from Small Change Lab</p>
+      <h1 id="g-h">Buhay<br>Maralita</h1>
+      <p class="tagline">Every life has a name.</p>
+      <p class="lede">A life simulation of an urban poor community in Metro Manila. Hundreds of residents wake before dawn, sort scrap, sell fishballs and borrow from the 5-6 lender. You can't control anyone, but you can help.</p>
+      <p class="ctas"><a class="btn" href="#shots">See it in action</a> <span class="soon">Coming soon to Google Play</span></p>
+      <ul class="facts" aria-label="Quick facts">
+        <li>Android</li><li>English &amp; Filipino</li><li>No ads</li><li>Plays offline</li><li>18+</li>
+      </ul>
+    </div>
+    <figure class="screen">
+      <video id="preview" autoplay muted loop playsinline preload="auto" poster="assets/buhay/poster.jpg" aria-label="Buhay Maralita preview video">
+        <source src="assets/buhay/preview.mp4" type="video/mp4">
+      </video>
+      <button class="sound" id="sound" type="button" aria-pressed="false">Sound off</button>
+    </figure>
   </div>
 </section>
 
-<div class="split">
-<section id="series" aria-labelledby="s-h">
-  <p class="kicker">Formats</p>
-  <h2 id="s-h">The series</h2>
-  <ul class="series-list">
-    <li class="series"><span class="label">Series 01</span><div><h3>Habit Myths</h3><p>The myth, then what the research says, then the real habit.</p></div></li>
-    <li class="series"><span class="label">Series 02</span><div><h3>The Numbers</h3><p>One stat brought to life with a worked, labelled-illustrative example.</p></div></li>
-    <li class="series"><span class="label">Series 03</span><div><h3>30-Day Log</h3><p>My own experiments and results: my numbers, not a study.</p></div></li>
+<section class="features" aria-labelledby="f-h">
+  <div class="wrap">
+    <h2 id="f-h">Families ask. You decide.</h2>
+    <p class="sub">A child is sick and the family can't afford medicine. Pay for it, take them to the hospital, or let it be. Every choice costs Grace, and every family remembers.</p>
+    <div class="cards">
+      <article class="card c-yellow"><h3>Every life has a name</h3><p>Follow anyone. See their family, goals, health, money, the people they love and the people they owe. The dead are remembered by name.</p></article>
+      <article class="card c-green"><h3>A whole barangay, hour by hour</h3><p>Work, school, meals, sleep, illness, fiestas, brawls and quiet kindness. Play with 1, 2 or 4 puroks.</p></article>
+      <article class="card c-red"><h3>Storms hit the poorest first</h3><p>Rain floods the low houses. Fires spread through shanties. Demolitions come with little warning. Recovery takes weeks.</p></article>
+      <article class="card c-blue"><h3>Goals and ways out</h3><p>Keep a child in school, fix the roof, start a cart, buy a house outside. Some families make it out. Some stay for their people.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="shots" id="shots" aria-labelledby="s-h">
+  <div class="wrap">
+    <h2 id="s-h">Screenshots</h2>
+    <p class="sub">Scroll sideways. Tap a screenshot to open it full size.</p>
+  </div>
+  <ul class="strip" tabindex="0" aria-label="Screenshots, scroll sideways">
+    <li><a href="assets/buhay/shots/01_map.webp"><img src="assets/buhay/shots/01_map.webp" alt="The community map, with residents going about their day" width="1280" height="720" loading="lazy"></a></li>
+    <li><a href="assets/buhay/shots/02_request.webp"><img src="assets/buhay/shots/02_request.webp" alt="Families ask, you decide: pay for medicine, take them to the hospital, or let it be" width="1280" height="720" loading="lazy"></a></li>
+    <li><a href="assets/buhay/shots/03_person.webp"><img src="assets/buhay/shots/03_person.webp" alt="A resident's page: family, health, money and goals" width="1280" height="720" loading="lazy"></a></li>
+    <li><a href="assets/buhay/shots/04_paper.webp"><img src="assets/buhay/shots/04_paper.webp" alt="The daily community newspaper" width="1280" height="720" loading="lazy"></a></li>
+    <li><a href="assets/buhay/shots/05_flood.webp"><img src="assets/buhay/shots/05_flood.webp" alt="A typhoon floods the low houses" width="1280" height="720" loading="lazy"></a></li>
+    <li><a href="assets/buhay/shots/06_data.webp"><img src="assets/buhay/shots/06_data.webp" alt="Community data" width="1280" height="720" loading="lazy"></a></li>
+    <li><a href="assets/buhay/shots/07_barangay.webp"><img src="assets/buhay/shots/07_barangay.webp" alt="A whole barangay with several puroks" width="1280" height="720" loading="lazy"></a></li>
   </ul>
 </section>
 
-<section id="tracker" aria-labelledby="tr-h">
-  <div class="feature">
+<section class="data" id="data" aria-labelledby="d-h">
+  <div class="wrap data-grid">
     <div>
-      <p class="kicker">Free tool</p>
-      <h2 id="tr-h">Free 30-day habit tracker</h2>
-      <p>A one-page tracker for one small habit at a time. No email needed. <a href="tracker.html">Use the online tracker</a> (saved in your browser) or <a href="assets/habit-tracker-30day.pdf">download the printable PDF</a>.</p>
-      <p class="ctas"><a class="btn" href="tracker.html">Open the tracker</a> <a class="btn btn-ghost" href="assets/habit-tracker-30day.pdf">Printable PDF</a></p>
+      <h2 id="d-h">Built on real data</h2>
+      <p>Wages, prices, the poverty line, 4Ps, TUPAD, PhilHealth, school costs and disease rates come from Philippine government and research sources. An in-game Research panel shows every source, and what the game simplifies.</p>
+      <ul class="srcs" aria-label="Sources"><li>PSA</li><li>PIDS</li><li>DOLE</li><li>DSWD</li><li>DOH</li></ul>
     </div>
-    <div class="mini" aria-hidden="true">
-      <p class="mini-title">Day 1–30</p>
-      <div class="mini-grid"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="today"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="note">
+      <h3>Before you play</h3>
+      <p>The game shows hard things that happen in real communities, including the deaths of children, drugs, police killings and sexual violence. It is meant for players 18 and over.</p>
+      <p>Free to play, with an optional one-time Full game purchase. No ads, no account, and your game saves on your phone.</p>
     </div>
   </div>
 </section>
-</div>
-
-<section id="newsletter" class="signup" aria-labelledby="t-h">
-  <p class="kicker">Newsletter</p>
-  <h2 id="t-h">One small habit, by email</h2>
-  <p>New Shorts, the cited fact behind each one, and one thing to try today. Occasional, short and free. Unsubscribe any time.</p>
-  <form action="https://db433956.sibforms.com/serve/MUIFAEQsqnGXK4loHUiWDEbDyG_PHJk5FLrr4ttWzhG1gh_NPSyo8sd4NdxitrGRzRQHQog5RdqVFYVFre0MD_F441yhbIUc7-IOln6kuDgX6CgERlHPxkNYlq7U6ujo61aas7Xtdsbfm9ADe0N1IVRzxPJo4DY92EB7fu38fVLaOcq48tso1fQ3o8UGlv9ajTlZfkJykOkAki7uLw==" method="post">
-    <label class="visually-hidden" for="EMAIL">Email address</label>
-    <input id="EMAIL" type="email" name="EMAIL" placeholder="you@example.com" autocomplete="email" required>
-    <!-- Brevo spam trap: leave empty and hidden -->
-    <input type="text" name="email_address_check" value="" class="trap" tabindex="-1" autocomplete="off" aria-hidden="true">
-    <input type="hidden" name="locale" value="en">
-    <div class="g-recaptcha" data-sitekey="6LeyExYuAAAAACIJvkTmHd3w1Lpvx1D5vf7eGrQ5"></div>
-    <button type="submit">Subscribe</button>
-  </form>
-  <p class="small">No spam. You will get a confirmation email first. Your email is used only for channel updates. This form is protected by reCAPTCHA; Google's <a href="https://policies.google.com/privacy" rel="noopener">privacy policy</a> and terms apply. See our <a href="privacy.html">privacy policy</a>.</p>
-</section>
-
-<section id="about" class="disclaimer" aria-labelledby="d-h">
-  <h2 id="d-h">Disclaimer and sources policy</h2>
-  <div class="disc-grid">
-    <p><strong>Educational content, not advice.</strong> Nothing here is financial, medical or professional advice. For money, health or safety decisions, talk to a qualified professional and follow local guidance.</p>
-    <p><strong>Sources.</strong> Every Short shows a cited source card with a stated limit of the finding. Illustrative numbers are labelled as illustrative. 30-Day Log results are one person's numbers, not studies.</p>
-    <p><strong>Affiliate links</strong> are always disclosed where they appear.</p>
-  </div>
-</section>
-</div>
 </main>
 
-<footer><div class="wrap foot">
-  <div class="foot-brand">
-    <img src="assets/dp.svg" alt="" width="44" height="44">
-    <p>Small Change Lab · @small_change_lab</p>
+<footer>
+  <div class="wrap foot">
+    <p class="foot-brand"><span class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Small Change Lab</p>
+    <p class="small"><a href="buhay-maralita/privacy/">Buhay Maralita privacy policy</a> · <a href="privacy.html">Site privacy</a> · <a href="https://github.com/Small-Change-Lab" rel="noopener">GitHub</a></p>
+    <p class="small">© Small Change Lab. Buhay Maralita is a simulation; its people are fictional.</p>
   </div>
-  <p class="social">
-    <a href="https://www.youtube.com/@small_change_lab" rel="noopener" target="_blank">YouTube</a> ·
-    <a href="https://www.tiktok.com/@small_change_lab" rel="noopener" target="_blank">TikTok</a> ·
-    <a href="https://www.instagram.com/small_change_lab/" rel="noopener" target="_blank">Instagram</a>
-  </p>
-  <div class="foot-legal">
-    <p class="small"><a href="privacy.html">Privacy policy</a> · <a href="#about">Disclaimer and sources</a></p>
-    <p class="small">© Small Change Lab. Educational content only.</p>
-  </div>
-</div></footer>
+</footer>
+
+<script>
+(function () {
+  var v = document.getElementById('preview'), b = document.getElementById('sound');
+  if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) { v.removeAttribute('autoplay'); v.pause(); v.controls = true; }
+  b.addEventListener('click', function () {
+    v.muted = !v.muted; if (!v.muted) v.play();
+    b.textContent = v.muted ? 'Sound off' : 'Sound on'; b.setAttribute('aria-pressed', String(!v.muted));
+  });
+})();
+</script>
 </body>
 </html>
