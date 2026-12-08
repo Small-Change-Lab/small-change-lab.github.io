@@ -215,7 +215,7 @@ td.n{font-family:var(--mono);text-align:right}
 @media (prefers-reduced-motion:reduce){.rs-chev{transition:none}}
 
 /* ---- banner, armed chip, tooltip ---- */
-#banner{position:fixed;z-index:6;top:calc(var(--hud-h) + var(--sat) + 10px);left:50%;transform:translateX(-50%);display:flex;gap:6px;flex-wrap:wrap;justify-content:center;pointer-events:none}
+#banner{position:fixed;z-index:6;top:calc(var(--hud-h) + var(--sat) + 10px);left:50%;transform:translateX(-50%);display:flex;gap:6px;flex-wrap:wrap;justify-content:center;pointer-events:none;max-width:calc(100vw - 24px - 2 * max(var(--sal),var(--sar)))}
 #banner:empty{display:none}
 #armed{position:fixed;z-index:9;left:50%;bottom:calc(var(--tb-h) + 24px + var(--sab));transform:translateX(-50%);display:flex;align-items:center;gap:10px;padding:6px 8px 6px 12px;background:var(--panel);border:2px solid var(--accent);border-radius:12px;box-shadow:var(--shadow);max-width:calc(100vw - 24px)}
 body.tray-open #armed{bottom:calc(var(--tb-h) + 104px + var(--sab))}
@@ -492,7 +492,7 @@ body.pk-guard .pkcard .pkopt{pointer-events:none}
 .whybtn{display:inline-flex;align-items:center;min-height:22px;margin-left:6px;padding:0 8px;border:1.5px solid var(--ol);border-radius:99px;background:var(--panel2);color:var(--accent);font:700 10.5px var(--mono);cursor:pointer;vertical-align:middle}
 .whybtn:hover,.whybtn:focus-visible{background:var(--accent);color:#1a1817}
 .pc-why{margin:8px 0 2px}.pc-why .whybtn{margin-left:0}
-#whybox{position:fixed;z-index:60;width:min(380px,calc(100vw - 16px));max-height:min(60dvh,420px);overflow:auto;background:var(--panel);color:var(--ink);border:2px solid var(--ol);border-radius:12px;box-shadow:var(--shadow);padding:10px 12px}
+#whybox{position:fixed;z-index:60;width:min(380px,calc(100vw - 16px - var(--sal) - var(--sar)));max-height:min(60dvh,420px);overflow:auto;background:var(--panel);color:var(--ink);border:2px solid var(--ol);border-radius:12px;box-shadow:var(--shadow);padding:10px 12px}
 #whybox[hidden]{display:none}
 #whybox .why-h{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:6px}
 #whybox .why-h b{font-family:var(--display);font-weight:400;letter-spacing:.04em;color:var(--accent)}
@@ -624,7 +624,7 @@ body button.gl:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
   .cat .ci{font-size:17px}.cat .cn{font-size:10.5px}.cat kbd,.pw kbd{display:none}
   #tray{padding:6px;gap:5px;border-radius:12px;max-width:calc(100vw - max(8px,var(--sal)) - var(--edge-r) - 130px)}
   .pw{min-width:70px;height:56px}.pw .pi{font-size:19px}.pw .pn{font-size:10.5px}
-  #armed{max-width:calc(100vw - 24px);font-size:12.5px}
+  #armed{max-width:calc(100vw - 24px - 2 * max(var(--sal),var(--sar)));font-size:12.5px}
   #armed small{display:none}
   #banner{top:calc(var(--hud-h) + var(--sat) + 6px)}
   /* zoom and minimap: bottom right; the minimap is smaller */
@@ -758,7 +758,7 @@ body button.gl:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
 .mm-zoom .pkbtn{width:auto;height:34px;padding:0 10px;border-radius:8px;border:2px solid var(--ol);background:var(--panel);font-size:12.5px;font-weight:700;white-space:nowrap;box-shadow:2px 2px 0 var(--ol);color:var(--ink)}
 .pkbtn:hover,.pkbtn[aria-expanded="true"]{border-color:var(--accent)}
 .pkbtn[hidden]{display:none}
-#purokMenu{position:fixed;z-index:26;display:flex;flex-direction:column;gap:4px;padding:8px;background:var(--panel);border:2px solid var(--ol);border-radius:10px;box-shadow:var(--shadow);min-width:200px;max-width:min(300px,calc(100vw - 16px));max-height:calc(100vh - 70px);overflow-y:auto}
+#purokMenu{position:fixed;z-index:26;display:flex;flex-direction:column;gap:4px;padding:8px;background:var(--panel);border:2px solid var(--ol);border-radius:10px;box-shadow:var(--shadow);min-width:200px;max-width:min(300px,calc(100vw - 16px - var(--sal) - var(--sar)));max-height:calc(100vh - 70px);overflow-y:auto}
 @media (max-height:480px){#purokMenu button[data-pk]{min-height:32px;padding:4px 10px}#purokMenu .pm-h{display:none}}
 #purokMenu[hidden]{display:none}
 #purokMenu .pm-t{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
