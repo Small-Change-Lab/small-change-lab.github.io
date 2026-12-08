@@ -47,6 +47,8 @@ The first time you start, a short **content note** appears. The game is made for
 
 **First game:** iskwater, 1 purok. Learn the rhythm before going bigger.
 
+**Guide me through the first day** (a switch on the same sheet, on for your first game): time waits while you try three things (meet a family, give Rice, bless a goal), and your first request arrives the next morning. The first four days stay calm, with no typhoon, fire or outbreak. Afterwards a small 🎯 chip at the top shows the goals of a good first month; tap it to see all three. Switch the guide off if you already know games like this.
+
 ### Free game and Full game (Android app)
 The core game is free: the iskwater community at 1 or 2 puroks, every power, every request and every story. In the Android app, a one-time **Full game** purchase (₱149, no subscription, no ads) opens the three choices marked 🔒:
 - the **dumpsite community**;
