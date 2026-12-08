@@ -47,7 +47,7 @@ The first time you start, a short **content note** appears. The game is made for
 
 **First game:** iskwater, 1 purok. Learn the rhythm before going bigger.
 
-**Guide me through the first day** (a switch on the same sheet, on for your first game): time waits while you try three things (meet a family, give Rice, bless a goal), and your first request arrives the next morning. The first four days stay calm, with no typhoon, fire or outbreak. Afterwards a small 🎯 chip at the top shows the goals of a good first month; tap it to see all three. Switch the guide off if you already know games like this.
+**Guide me through the first day** (a switch on the same sheet, on for your first game): time waits while a short tour shows you how to play. You meet a family, give Rice and bless a goal, then see the power groups, Grace and Trust, the side panels and the paper, and the speed and Skip time buttons. Your first request arrives the next morning; once you answer it, the guide ends and the community is yours. The first four days stay calm, with no typhoon, fire or outbreak. You can skip the guide at any time (tap **Skip the guide** twice).
 
 ### Free game and Full game (Android app)
 The core game is free: the iskwater community at 1 or 2 puroks, every power, every request and every story. In the Android app, a one-time **Full game** purchase (₱149, no subscription, no ads) opens the three choices marked 🔒:
