@@ -95,12 +95,14 @@ Grace is what you spend on powers and on answering requests.
 - **Maximum:** ✨40. Grace above the cap is wasted, so don't hoard.
 - **Regeneration:** a little every in-game hour. The rate depends almost entirely on **Trust**:
 
-| Trust | Grace per week (about) |
-|---|---|
-| 20 | 8 |
-| 50 | 23 |
-| 75 | 40 |
-| 100 | 59 |
+| Trust | Grace per week (about), Easy | Normal | Hard |
+|---|---|---|---|
+| 20 | 8 | 6 | 5 |
+| 50 | 23 | 18 | 14 |
+| 75 | 40 | 32 | 24 |
+| 100 | 59 | 47 | 35 |
+
+- **Difficulty** sets how fast Grace comes back: **Easy** (full speed: you can usually give Full help to everyone who asks), **Normal** (80%, the default: some days you choose who gets Full help) or **Hard** (60%: most days you choose who gets Full help, who gets less, and who you let be). Pick it on the New community sheet. You can change it any time in **Settings → Difficulty (this game)**, and it applies at once. Games started before version 0.16 play as Easy.
 
 ### 🤝 Trust (Tiwala)
 Trust is how much the community believes in you. It starts at **50** and slowly drifts back toward 50, so your *choices*, not time, decide where it ends.
@@ -155,6 +157,8 @@ Each card shows:
 - **Sick cards come first.** Nobody dies of an illness before their card has arrived and run its course. When a sick card comes, it matters.
 - **Leave 5-6 for good** is the most expensive card, and one of the most powerful: it clears the loan and keeps the collector away for 60 days.
 - **"Let it be" is a real choice.** You can't afford everything. Sometimes the right move is to save Grace for tomorrow's sick child.
+- **Two families at once.** Some mornings two families ask together. When you can't afford Full help for both, a note tells you so: choose who gets the full help and who gets less.
+- **A way out of 5-6 turned down** (let be, or left to run out) is not offered to that family again for 30 days. Their debt still plays out.
 
 **After you help,** look for a **ripple**: 20–40 days later, a follow-up line tells you what came of it ("came by to say thanks", "the trouble came back, they ask again").
 
