@@ -874,6 +874,8 @@ body button.gl:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
 #obTip .rowbtns{display:flex;gap:8px;flex-wrap:wrap}
 #obTip .rowbtns button{background:#1a1817;color:var(--ink);min-height:34px;padding:5px 12px;border-radius:9px;border:0;font-weight:700}
 #obTip .rowbtns button.primary{background:#fff;color:#1a1817}
+#obTip .rowbtns #obSkip{background:none;color:#1a1817;font-weight:600;font-size:12px;text-decoration:underline;text-underline-offset:2px;opacity:.75;min-height:30px;padding:4px 2px;margin-left:auto}
+#obTip .rowbtns #obSkip.sure{background:#1a1817;color:var(--ink);text-decoration:none;opacity:1;padding:4px 10px}
 .ob-hl{outline:3px solid var(--accent)!important;outline-offset:3px;animation:obPulse 1.1s ease-in-out infinite}
 @keyframes obPulse{50%{outline-color:transparent}}
 #obChip{position:fixed;z-index:19;top:calc(var(--hud-h) + var(--sat) + 8px);left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:8px;max-width:min(420px,calc(100vw - 2 * var(--dr-l, 80px)));
