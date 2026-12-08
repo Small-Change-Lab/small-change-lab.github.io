@@ -45,6 +45,7 @@ background:radial-gradient(60rem 30rem at 80% 10%,rgba(242,176,30,.14),transpare
 .tagline{font-weight:700;font-size:clamp(1.2rem,2.6vw,1.6rem);margin:0 0 .6rem}
 .lede{color:var(--muted);font-size:1.05rem;max-width:34rem;margin:0}
 .ctas{display:flex;flex-wrap:wrap;align-items:center;gap:1rem;margin:1.5rem 0 0}
+.hint{margin:.8rem 0 0;font-size:.9rem;opacity:.8;max-width:34rem}
 .soon{font-family:var(--mono);font-size:.85rem;color:var(--good);border:2px dashed rgba(111,212,138,.55);border-radius:10px;padding:.5rem .8rem}
 .facts{list-style:none;display:flex;flex-wrap:wrap;gap:.45rem;padding:0;margin:1.4rem 0 0}
 .facts li{font-size:.8rem;font-weight:600;color:var(--muted);background:var(--bg2);border:1px solid var(--line);border-radius:999px;padding:.15rem .65rem}

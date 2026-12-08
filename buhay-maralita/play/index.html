@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Buhay Maralita</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="screen-orientation" content="landscape">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0c0d11">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="preload" href="css/fonts/Bungee-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="css/fonts/WorkSans-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/fonts/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="cv" data-i18n-aria="ui.mapAria" aria-label="Map of the community, with residents moving through their day"></canvas>
+
+<!-- Top HUD -->
+<header id="hud">
+  <button class="ibtn" id="menuBtn" data-i18n-aria="ui.menuAria" aria-label="Open menu">☰</button>
+  <div class="hud-date">
+    <span class="dn" id="dnIcon" aria-hidden="true">☀</span>
+    <div><span id="dayLbl">Araw 1</span><span id="dayShort" aria-hidden="true"></span><b class="clk" id="clock">5:30 AM</b></div>
+    <span class="wx" id="wx"></span>
+  </div>
+  <div class="seg" id="speedSeg" role="group" data-i18n-aria="ui.speedAria" aria-label="Simulation speed">
+    <button data-s="0" aria-pressed="false" data-i18n-title="ui.pauseTitle" title="Pause (space)">❚❚</button><button data-s="1" aria-pressed="true">1×</button><button data-s="5" aria-pressed="false">5×</button><button data-s="20" aria-pressed="false">20×</button><button data-s="60" aria-pressed="false">60×</button>
+  </div>
+  <button class="ibtn" id="skipBtn" aria-haspopup="true" data-i18n-title="skip.title" title="Laktawan ang oras">⏭</button>
+  <div class="grow"></div>
+  <div class="meters" id="meters">
+    <div class="meter" id="mGrace" role="img"><i aria-hidden="true">✨</i><span class="ml" data-i18n="hud.grace">Biyaya</span><div class="mbar"><div class="mfl" id="graceFl"></div></div><b id="graceN">70</b></div>
+    <div class="meter" id="mTrust" role="img"><i aria-hidden="true">🤝</i><span class="ml" data-i18n="hud.trust">Tiwala</span><div class="mbar"><div class="mfl trust" id="trustFl"></div></div><b id="trustN">50</b></div>
+  </div>
+  <div class="pills">
+    <button class="pill pill-pop" data-pill="pamumuhay" data-i18n-title="hdr.pop" title="Populasyon"><i aria-hidden="true">👥</i><b id="hPop">0</b></button>
+    <button class="pill" data-pill="ekonomiya" data-i18n-title="hdr.hungry" title="Kulang sa kain"><i aria-hidden="true">🍚</i><b id="hHungry">0%</b></button>
+    <button class="pill" data-pill="kalusugan" data-i18n-title="hdr.sick" title="May sakit"><i aria-hidden="true">🤒</i><b id="hSick">0</b></button>
+    <button class="pill pill-dead" data-pill="pamumuhay" data-i18n-title="hdr.dead" title="Namatay"><i aria-hidden="true">✝</i><b id="hDead">0</b></button>
+  </div>
+  <button class="ibtn" id="chronBtn" data-i18n-title="chron.open" title="Balita ng San Isidro (N)"><span aria-hidden="true">📰</span><em id="chronN"></em></button>
+  <button class="ibtn" id="muteBtn" aria-pressed="false" data-i18n-title="ui.muteTitle" title="Event toasts">🔔</button>
+</header>
+
+<!-- Left rail -->
+<nav id="rail" data-i18n-aria="ui.railAria" aria-label="Panels">
+  <button class="ibtn" data-dr="people" data-i18n-title="dr.people.t" title="Mga Residente (R)"><span aria-hidden="true">👥</span></button>
+  <button class="ibtn" data-dr="datos" data-i18n-title="dr.datos.t" title="Datos (C)"><span aria-hidden="true">📊</span></button>
+  <button class="ibtn" data-dr="balita" data-i18n-title="dr.balita.t" title="Balita (L)"><span aria-hidden="true">📜</span></button>
+  <button class="ibtn" data-dr="refs" data-i18n-title="dr.refs.t" title="Pananaliksik"><span aria-hidden="true">📚</span></button>
+</nav>
+
+<!-- Drawers -->
+<aside class="drawer" id="dr-people" data-drawer="people" aria-hidden="true">
+  <div class="dh"><h2 data-i18n="ui.residents">Mga Residente</h2><button class="ibtn x" data-close="drawer" data-i18n-aria="ui.close" aria-label="Isara">✕</button></div>
+  <div class="db">
+    <p class="sub" id="popLine"></p>
+    <input type="search" id="resSearch" data-i18n-ph="ui.search" placeholder="Hanapin ang pangalan…" autocomplete="off">
+    <div class="filters" role="group" data-i18n-aria="ui.filterAria" aria-label="Filter residents">
+      <select id="resPurok" class="chipsel" hidden data-i18n-aria="purok.filter" aria-label="Purok"></select><button data-f="lahat" aria-pressed="true" data-i18n="f.lahat">Lahat</button><button data-f="sakit" aria-pressed="false" data-i18n="f.sakit">May sakit</button><button data-f="gutom" aria-pressed="false" data-i18n="f.gutom">Gutom</button><button data-f="payat" aria-pressed="false" data-i18n="f.payat">Payat o bansot</button><button data-f="bata" aria-pressed="false" data-i18n="f.bata">Bata</button><button data-f="matanda" aria-pressed="false" data-i18n="f.matanda">Matanda</button>
+    </div>
+    <div class="fams" id="people"></div>
+  </div>
+</aside>
+<aside class="drawer" id="dr-datos" data-drawer="datos" aria-hidden="true">
+  <div class="dh"><h2 data-i18n="ui.data">Datos ng Komunidad</h2><button class="ibtn x" data-close="drawer" data-i18n-aria="ui.close" aria-label="Isara">✕</button></div>
+  <div class="db">
+    <div class="tabs" role="group" data-i18n-aria="ui.dataAria" aria-label="Data category"><button data-dt="kalusugan" aria-pressed="true" data-i18n="dt.kalusugan">Kalusugan</button><button data-dt="ekonomiya" aria-pressed="false" data-i18n="dt.ekonomiya">Ekonomiya</button><button data-dt="pamumuhay" aria-pressed="false" data-i18n="dt.pamumuhay">Pamumuhay</button><button data-dt="krimen" aria-pressed="false" data-i18n="dt.krimen">Krimen</button><button data-dt="yumao" aria-pressed="false" data-i18n="dt.yumao">Mga yumao</button></div>
+    <select id="statScope" class="chipsel statscope" hidden data-i18n-aria="purok.scope" aria-label="Scope"></select>
+    <div class="stats" id="stats"></div>
+    <div class="rowbtns"><button data-dr="refs" data-i18n="ui.refsBtn">Saan galing ang mga datos? Pananaliksik</button></div>
+  </div>
+</aside>
+<aside class="drawer" id="dr-balita" data-drawer="balita" aria-hidden="true">
+  <div class="dh"><h2 data-i18n="ui.events">Mga Pangyayari</h2><button class="ibtn x" data-close="drawer" data-i18n-aria="ui.close" aria-label="Isara">✕</button></div>
+  <div class="db">
+    <div class="tabs" id="logMode" role="group"><button data-lm="all" aria-pressed="true" data-i18n="log.all">Lahat</button><button data-lm="person" id="logOnly" aria-pressed="false"></button><button data-lm="mine" aria-pressed="false" data-i18n="log.mine">Mga ginawa mo</button></div>
+    <div class="tabs logcats" id="logCats" role="group" data-i18n-aria="log.catAria" aria-label="Filter by kind"><button data-lc="all" aria-pressed="true" data-i18n="lc.all">Lahat</button><button data-lc="income" aria-pressed="false" data-i18n="lc.income">Kita</button><button data-lc="spend" aria-pressed="false" data-i18n="lc.spend">Gastos</button><button data-lc="crime" aria-pressed="false" data-i18n="lc.crime">Krimen</button><button data-lc="health" aria-pressed="false" data-i18n="lc.health">Kalusugan</button><button data-lc="story" aria-pressed="false" data-i18n="lc.story">Kuwento</button></div>
+    <div class="tabs logtier"><button id="minorTgl" aria-pressed="false" data-i18n="log.minor">Isama ang maliliit na balita</button></div>
+    <ul class="log" id="log"></ul>
+  </div>
+</aside>
+<aside class="drawer" id="dr-refs" data-drawer="refs" aria-hidden="true">
+  <div class="dh"><h2 data-i18n="menu.refs">Pananaliksik</h2><button class="ibtn x" data-close="drawer" data-i18n-aria="ui.close" aria-label="Isara">✕</button></div>
+  <div class="db" id="refsBody"></div>
+</aside>
+
+<!-- Contextual inspector -->
+<aside id="insp" hidden aria-live="off">
+  <div id="inspHead"></div>
+  <div id="inspTabs" class="itabs" role="tablist"></div>
+  <div id="inspBody" class="ibody"></div>
+</aside>
+
+<div id="skipMenu" hidden></div>
+<div id="banner"></div>
+<div id="armed" hidden></div>
+<div id="tip" hidden></div>
+<div id="toasts" aria-live="polite"></div>
+
+<!-- Minimap -->
+<div id="minimap">
+  <div class="mm-zoom"><button id="purokBtn" class="pkbtn" hidden aria-haspopup="true" aria-expanded="false"></button><button id="zIn" data-i18n-aria="ui.zin" data-i18n-title="ui.zin" aria-label="Zoom in">+</button><button id="zOut" data-i18n-aria="ui.zout" data-i18n-title="ui.zout" aria-label="Zoom out">−</button><button id="zFit" data-i18n-aria="ui.zfit" data-i18n-title="ui.zfit" aria-label="Show whole map">⤢</button><button id="mmToggle" aria-label="Hide minimap" aria-pressed="true"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><rect x="2" y="3.5" width="16" height="13" rx="1.5" fill="none" stroke="currentColor" stroke-width="2"/><rect x="5.5" y="7" width="6" height="4.5" fill="var(--accent)" stroke="currentColor" stroke-width="1.4"/></svg></button></div>
+  <canvas id="mini" width="160" height="104" data-i18n-aria="ui.mmAria" aria-label="Minimap"></canvas>
+</div>
+
+<!-- Power toolbar -->
+<div id="toolbar">
+  <div id="tray" hidden></div>
+  <div id="cats" role="group" data-i18n-aria="pw.title" aria-label="Powers"></div>
+</div>
+
+<div class="toast" id="toast" hidden></div>
+<div class="modal" id="modal" hidden><div class="box" id="modalBox"></div></div>
+<div id="coach" hidden></div>
+
+<!-- Phones in portrait: the game is landscape only (device.js shows this and pauses) -->
+<div id="rotate" role="alertdialog" aria-live="assertive" aria-labelledby="rotT" hidden>
+  <svg class="rot-ico" viewBox="0 0 120 120" width="120" height="120" aria-hidden="true">
+    <g class="rot-arc"><path d="M22 40 A44 44 0 0 1 84 22" fill="none" stroke="#f2b01e" stroke-width="5" stroke-linecap="round"/><path d="M84 8 L86 24 L70 26" fill="none" stroke="#f2b01e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g class="rot-phone"><rect x="40" y="26" width="40" height="68" rx="8" fill="#23262e" stroke="#f1ebe2" stroke-width="4"/><rect x="46" y="36" width="28" height="44" rx="2" fill="#0c0d11"/><circle cx="60" cy="87" r="2.6" fill="#f1ebe2"/></g>
+  </svg>
+  <h2 id="rotT" data-i18n="rot.title">Ikiling ang telepono</h2>
+  <p data-i18n="rot.sub">Pahalang lang ang laro. Hinto ang oras hanggang ikiling mo.</p>
+  <h2 class="rot-alt" id="rotT2">Rotate your phone</h2>
+  <p class="rot-alt" id="rotS2">The game plays in landscape only. Time is paused until you turn it.</p>
+</div>
+
+
+<script src="js/game.1b8a5277.js"></script>
+</body>
+</html>
