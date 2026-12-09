@@ -896,3 +896,6 @@ body button.gl:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
 .signs small{opacity:.75}
 .signs small.good{opacity:1}
 .signs .sub{margin:4px 0 0;font-size:12px;opacity:.75}
+
+/* Desktop: the inspector header does not scroll, so a long Power list scrolls inside itself (on phones the whole card scrolls) */
+@media (min-height:620.01px) and (min-width:760.01px){#quick:not([hidden]){max-height:min(36vh,280px);overflow-y:auto;overscroll-behavior:contain}}
