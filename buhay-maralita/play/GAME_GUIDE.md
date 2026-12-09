@@ -261,9 +261,10 @@ Some goals are the first rung of a ladder. After a success there's a **70% chanc
 
 | Ladder | Rung 1 | Rung 2 | Rung 3 |
 |---|---|---|---|
-| 🛒 Livelihood | Fishball cart (+₱35 a day) | 🍲 Food stall (+₱70 a day) | 🏪 Sari-sari store (+₱95 a day) |
+| 🛒 Livelihood | A cart: fishball, taho, banana-cue or kakanin (+₱35 a day) | 🍲 A stall: ihaw-ihaw, vegetables, ukay-ukay or lugaw (+₱70 a day) | 🏪 Sari-sari store (+₱95 a day) |
 | 🏠 House | Fix the roof | 🧱 Solid walls (fewer fires) | 🚽 Own toilet (a quarter less diarrhea) |
-| 📚 Education | Keep a child in school | 🎓 College | 🎧 A BPO call-center job at 16+ (about ₱620 a day) |
+| 📚 Education | Keep a child in school (the goal shows the grade) | 🎓 College | 🎧 A call-center job, 🍎 a teacher or 🩺 a nurse (teachers and nurses must pass a board exam, and can retake it) |
+| 🔧 Skills | 🛠 Steady work | 📜 TESDA training | 🔧 A skilled job (electrician, welder, caregiver) or ✈ work abroad through a licensed agency |
 | 💸 Money | Pay off the 5-6 | 👥 Join a paluwagan | 🛟 An emergency fund |
 
 - **Rebuild** after a disaster leads into the House ladder.
@@ -385,7 +386,7 @@ Every family has a **class**, shown in its family panel. It follows the income c
 - evictions, goals met and failed, and the three biggest moments;
 - any crimes.
 
-**The year review.** Every 365 days (also at the end of a year skip, after its summary) a review tells the year's story: its biggest moments, who died and why, what you did (requests answered and left unanswered, trouble you saw before anyone asked, families that left 5-6), and how each family you followed fared.
+**The year review.** Every 365 days (also at the end of a year skip, after its summary) a review tells the year's story: its biggest moments, who died and why, what you did (requests answered and left unanswered, trouble you saw before anyone asked, families that left 5-6), and how each family you followed fared, with the answer to its question for the year (for example “Will Aira make it to Grade 11?”, also shown in the house panel). Use ‹ › to step between years.
 
 > A year skip takes a few seconds with 1 purok and longer with 4. Skipping is honest: deaths and evictions still happen. You just aren't there.
 
@@ -394,6 +395,14 @@ Every family has a **class**, shown in its family panel. It follows the income c
 ## 11. Life, death and memory
 
 People are born, grow, get sick, recover, age and die. Causes follow Philippine health data: diarrhea, TB, dengue, pneumonia, childbirth, violence and old age.
+
+### Life choices
+Residents decide their own lives, and you can watch them think. When someone faces a big choice, a **🤔 thought** shows the question over their head, and their panel lists it under **Recent decisions** with the reasons on each side. Their situation and personality decide it, with a little chance on close calls.
+
+- **Money:** borrow at 5-6 for rice, or go without; pay a recruiter for a job abroad. 5-6 lenders have names (the outside lender, or a better-off neighbour), and they can **refuse**: families with no steady work, who borrowed too often, or who hid from the collector.
+- **School:** at 16, a student chooses between **senior high** (two more years) and work.
+- **Couples:** single adults start seeing each other, then decide whether to move in together. Living-in couples may **marry**, for about ₱5,000, or free at the **Kasalang Bayan** every February. Some separate, most often after violence. There is no divorce, so a separated person stays married on paper and cannot marry again.
+- **Old age:** from 60, people decide when to stop working (everyone stops by 72). Only those who paid into **SSS** for 10 years or more get a monthly pension; a few get a one-time sum, and most get nothing. Seniors without a pension get the social pension. Elders living alone may move in with another family.
 
 - **Memorials:** every death opens a ***Buhay ni ___*** card with the person's life story: where they lived, what they hoped for, their last thought. Open it from the death notice, the ✝ counter, the skip summary or the **Mga yumao** (the departed) list.
 - **Share:** memorials and paper editions can be shared as images.

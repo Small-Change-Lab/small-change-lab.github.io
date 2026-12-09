@@ -905,6 +905,16 @@ body button.gl:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
 #pkMore{position:fixed;z-index:26;transform:translateX(-50%);padding:4px 12px;min-height:28px;border-radius:999px;background:var(--accent);color:#1a1817;border:2px solid var(--ol);box-shadow:2px 2px 0 var(--ol);font:700 11.5px var(--mono);white-space:nowrap}
 #pkMore[hidden]{display:none}
 .yb-pin{margin:8px 0 4px}.yb-pin small{color:var(--muted);margin-left:4px}
-[data-panel="yb"] .rowbtns button[aria-pressed="true"]{outline:2px solid var(--accent)}
 .fam.pinned{border-left:3px solid var(--accent);padding-left:4px}
 .pinmark{font-size:.9em}
+.yb-foot{align-items:center}
+.yb-nav{display:flex;align-items:center;gap:6px}.yb-nav span{font:700 12px var(--mono);white-space:nowrap;padding:0 4px}.yb-nav button{min-width:40px;font-size:18px;padding:0 8px}.yb-nav button:disabled{opacity:.35}
+@media (min-width:560px){.skipbox .grid2.sk.yb4{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.arcq{margin:6px 0;padding:6px 8px;border-radius:8px;background:var(--panel2);font-size:12.5px;line-height:1.4}.arcq small{color:var(--muted)}.arcq.yes small{color:#6fd48a}.arcq.no small{color:#ff8a76}
+/* life choices: the person's latest decisions, and who they are with */
+.decs{margin-top:10px;border-top:2px dashed var(--line);padding-top:6px}
+.decs h5{margin:0 0 4px;font:400 11px var(--display);letter-spacing:.05em;text-transform:uppercase;color:var(--accent)}
+.dec{padding:4px 0 5px;font-size:12.5px;line-height:1.35;border-bottom:1px solid var(--line)}.dec:last-child{border-bottom:0}
+.dec em{font-style:normal;font-weight:700;color:#ff9b6a}.dec.y em{color:#6fd48a}
+.dec small{display:block;color:var(--muted);font-size:11.5px}.dec small span{display:block}
+.sub.partner{margin:6px 0 0}
