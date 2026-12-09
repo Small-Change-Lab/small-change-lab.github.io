@@ -918,3 +918,4 @@ body button.gl:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
 .dec em{font-style:normal;font-weight:700;color:#ff9b6a}.dec.y em{color:#6fd48a}
 .dec small{display:block;color:var(--muted);font-size:11.5px}.dec small span{display:block}
 .sub.partner{margin:6px 0 0}
+.family .fdead{color:var(--muted)}

@@ -396,6 +396,9 @@ Every family has a **class**, shown in its family panel. It follows the income c
 
 People are born, grow, get sick, recover, age and die. Causes follow Philippine health data: diarrhea, TB, dengue, pneumonia, childbirth, violence and old age.
 
+### Family
+Open a person to see their **Family**: who they are the son or daughter, brother or sister, grandchild, father or mother, grandparent, and husband or wife of. Tap a name to jump to that person. The dead are marked †, and family working abroad ✈. For the families that were already in the purok, the game works out these relations from their ages; babies born later know their parents.
+
 ### Life choices
 Residents decide their own lives, and you can watch them think. When someone faces a big choice, a **🤔 thought** shows the question over their head, and their panel lists it under **Recent decisions** with the reasons on each side. Their situation and personality decide it, with a little chance on close calls.
 
