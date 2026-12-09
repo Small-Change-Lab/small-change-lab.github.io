@@ -289,6 +289,7 @@ The family panel sums up the family's requests, and the memorial lists both when
 - **Because of you:** consequences of your own powers and answers, good or bad.
 - **Requests:** what was asked and what you did.
 - With puroks: **Around the barangay**, one to three lines from the other puroks.
+- **Families you follow:** the warning signs of up to 3 families you chose, or that all is well. Open a house and press **📌 Follow family**; press it again to stop. Followed families are marked 📌 at the top of **Residents**.
 
 Close it with **Close** (or Esc) and the day's requests arrive. **Older** and **Newer** browse recent editions; **Share** makes an image of the edition.
 
@@ -383,6 +384,8 @@ Every family has a **class**, shown in its family panel. It follows the income c
 - births and deaths, with every death named; tap a name to open the memorial;
 - evictions, goals met and failed, and the three biggest moments;
 - any crimes.
+
+**The year review.** Every 365 days (also at the end of a year skip, after its summary) a review tells the year's story: its biggest moments, who died and why, what you did (requests answered and left unanswered, trouble you saw before anyone asked, families that left 5-6), and how each family you followed fared.
 
 > A year skip takes a few seconds with 1 purok and longer with 4. Skipping is honest: deaths and evictions still happen. You just aren't there.
 

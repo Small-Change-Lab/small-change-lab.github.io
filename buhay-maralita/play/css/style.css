@@ -899,3 +899,12 @@ body button.gl:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
 
 /* Desktop: the inspector header does not scroll, so a long Power list scrolls inside itself (on phones the whole card scrolls) */
 @media (min-height:620.01px) and (min-width:760.01px){#quick:not([hidden]){max-height:min(36vh,280px);overflow-y:auto;overscroll-behavior:contain}}
+
+/* phones: a request card hidden below the fold gets a fade and a "more" chip */
+#toasts.more{-webkit-mask-image:linear-gradient(to bottom,#000 calc(100% - 34px),transparent);mask-image:linear-gradient(to bottom,#000 calc(100% - 34px),transparent)}
+#pkMore{position:fixed;z-index:26;transform:translateX(-50%);padding:4px 12px;min-height:28px;border-radius:999px;background:var(--accent);color:#1a1817;border:2px solid var(--ol);box-shadow:2px 2px 0 var(--ol);font:700 11.5px var(--mono);white-space:nowrap}
+#pkMore[hidden]{display:none}
+.yb-pin{margin:8px 0 4px}.yb-pin small{color:var(--muted);margin-left:4px}
+[data-panel="yb"] .rowbtns button[aria-pressed="true"]{outline:2px solid var(--accent)}
+.fam.pinned{border-left:3px solid var(--accent);padding-left:4px}
+.pinmark{font-size:.9em}
