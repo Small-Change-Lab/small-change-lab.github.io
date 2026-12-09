@@ -919,3 +919,17 @@ body button.gl:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
 .dec small{display:block;color:var(--muted);font-size:11.5px}.dec small span{display:block}
 .sub.partner{margin:6px 0 0}
 .family .fdead{color:var(--muted)}
+
+/* Your own family (myfamily.js) */
+.modal .box[data-panel="myfam"]{max-width:760px}
+.field input,.mf-row input,.mf-row select{width:100%;min-height:44px;padding:6px 10px;border-radius:10px;border:2px solid var(--ol);background:var(--panel2);color:var(--ink);font:inherit;font-size:15px;box-sizing:border-box;min-width:0}
+.field input:focus-visible,.mf-row input:focus-visible,.mf-row select:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.mf-row{display:grid;grid-template-columns:minmax(0,1.5fr) 64px minmax(0,.9fr) minmax(0,1.5fr) minmax(0,1.4fr) 40px;gap:6px;margin-bottom:8px;align-items:center}
+.mf-del{min-height:44px;padding:0;font-size:16px}
+#mfAdd{margin:2px 0 8px}
+@media (max-width:640px){
+  .mf-row{grid-template-columns:minmax(0,1fr) 60px minmax(0,.8fr) 40px;padding-bottom:8px;border-bottom:1px solid var(--ol)}
+  .mf-row [data-f="role"]{grid-column:1 / 3}
+  .mf-row [data-f="job"]{grid-column:3 / 5}
+  .mf-row .mf-del{grid-column:4;grid-row:1}
+}

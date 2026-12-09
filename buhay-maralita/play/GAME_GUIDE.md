@@ -32,14 +32,18 @@ This guide takes you from your first five minutes to your first year. Numbers he
 
 ## 1. Starting a community
 
-From the title screen, press **Start** (or **New community** if you already have a save). The new-community sheet has four choices:
+From the title screen, press **Start** (or **New community** if you already have a save). The new-community sheet has these choices:
 
 | Choice | Options | What it changes |
 |---|---|---|
-| **Community** | Ordinary informal settlement (iskwater) · Dumpsite community (like Smoky Mountain) 🔒 | The dumpsite has makeshift houses, more scavenging, less cash and more illness |
+| **Community** | Ordinary informal settlement (iskwater) · Dumpsite community (like Smoky Mountain) 🔒 · Relocation site (far from Manila) 🔒 | The dumpsite has makeshift houses, more scavenging, less cash and more illness. The relocation site is described below |
 | **Era** | 2026 (today) | Laws and prices for that year. Only 2026 for now |
 | **Size** | 1 purok (~17 families) · 2 puroks (~34) · 4 puroks (~68) 🔒 | Bigger is richer but slower on older phones. Start with 1 |
 | **Language** | 🌐 English / Filipino (title screen, top right) | Switch any time |
+
+**Put your own family in** 🔒 (a switch on the same sheet): after **Start**, a form asks for a family name and up to 10 people. For each person: a name, age, sex, how they are related to **Me** (husband or wife, live-in partner, child, parent, brother or sister, other relative) and their work (or let the game pick). The family gets a house in the first purok, with those relations exactly, and you follow them from day one. The last family you entered is remembered on the device.
+
+**The relocation site** 🔒 is an NHA resettlement site far from Manila, like the ones in Bulacan or Rizal. Every family has a concrete row house with its own toilet, so there is less illness and far fewer fires. But there is little work nearby: a city job costs about ₱120 a day in fares (₱30 elsewhere), and pay is lower. Some families wait months for an electric meter. After a free first year, the house costs ₱300 a month, and most families fall behind; at 12 months NHA sends a demand letter. Twice a year each family weighs **going back to Manila**: work and family there, against a house of their own, the children's school and no more floods. A family that leaves passes on its unit, and a new family moves in.
 
 The preview under the choices tells you how many families and people you'll get, their main livelihoods and their main risks.
 
@@ -50,12 +54,14 @@ The first time you start, a short **content note** appears. The game is made for
 **Guide me through the first day** (a switch on the same sheet, on for your first game): time waits while a short tour shows you how to play. You meet a family, give Rice and bless a goal, then see the power groups, Grace and Trust, the side panels and the paper, and the speed and Skip time buttons. Your first request arrives the next morning; once you answer it, the guide ends and the community is yours. The first four days stay calm, with no typhoon, fire or outbreak. You can skip the guide at any time (tap **Skip the guide** twice).
 
 ### Free game and Full game (Android app)
-The core game is free: the iskwater community at 1 or 2 puroks, every power, every request and every story. In the Android app, a one-time **Full game** purchase (₱149, no subscription, no ads) opens the three choices marked 🔒:
+The core game is free: the iskwater community at 1 or 2 puroks, every power, every request and every story. In the Android app, a one-time **Full game** purchase (₱149, no subscription, no ads) opens the choices marked 🔒:
+- the **relocation site**;
+- **your own family**;
 - the **dumpsite community**;
 - the **4-purok barangay**;
 - **Sandbox mode** (see [section 12](#12-settings-worth-knowing)).
 
-Pick a locked choice, or tap **Full game** on the title screen, to see the offer. **Restore purchase** is on the same page if you reinstall or change phones. Saves you already have keep working whatever community they use, and the web version is fully open.
+Pick a locked choice, or tap **Full game** on the title screen, to see the offer. **Restore purchase** is on the same page if you reinstall or change phones. Saves you already have keep working whatever community they use. In the free web version these choices stay locked.
 
 ---
 
