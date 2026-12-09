@@ -888,3 +888,11 @@ body button.gl:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
 @keyframes obGrace{50%{box-shadow:0 0 0 3px var(--accent)}}
 @media (prefers-reduced-motion:reduce){.ob-hl,#mGrace.full{animation:none}#mGrace.full{box-shadow:0 0 0 2px var(--accent)}}
 @media (max-height:500px){#obTip{width:min(280px,calc(100vw - 20px))}#obTip p{font-size:13px}}
+
+/* Signs of trouble (notice.js) */
+.signs{margin:6px 0 8px;padding:6px 9px;border-left:3px solid #f2b01e;background:rgba(242,176,30,.08);border-radius:6px}
+.signs h5{margin:0 0 4px}
+.signs ul{margin:0;padding:0;list-style:none;font-size:13px;line-height:1.45}
+.signs small{opacity:.75}
+.signs small.good{opacity:1}
+.signs .sub{margin:4px 0 0;font-size:12px;opacity:.75}

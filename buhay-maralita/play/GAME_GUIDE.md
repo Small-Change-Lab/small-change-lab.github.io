@@ -143,12 +143,12 @@ Each card shows:
 | 🔥 Fire (lost their home) | Help ✨3 | Full help ✨12 |
 | 🏠 Rent overdue | Help ✨3 | Full help ✨9 |
 | 🚪 Evicted, nowhere to sleep | Help ✨4 | Full help ✨10 |
-| 💸 Behind on the 5-6 payment | Help ✨3 | Full help ✨10 |
+| 💸 Behind on the 5-6 payment | Cover this week ✨3 | Neighbours chip in ✨7 (or Full help ✨10 when nobody can) |
 | 🏥 Hospital bill | Help ✨4 | Full help ✨12 |
 | 🤒 Sick, can't afford medicine | Pay for medicine ✨4 | Take them to the hospital ✨10 |
-| 🍚 Hunger, wasting away | Help ✨3 | Full help ✨8 |
-| 🔓 Leave 5-6 for good | Help ✨3 | Leave 5-6 for good ✨16 |
-| ⛓ In detention | Visit with food ✨3 | Pay the areglo ✨12 |
+| 🍚 Hunger, wasting away | Food now ✨3 | Enrol in 4Ps ✨8, a Livelihood kit ✨10, or Full help ✨8 (whichever fits the family) |
+| 🔓 Leave 5-6 for good | Help ✨3 | Leave 5-6 for good ✨12 |
+| ⛓ In detention | Visit with food ✨3 | Pay the areglo ✨12 (Trust −1: it is a bribe) |
 | 🤝 Make peace between two neighbours | Make peace ✨4 | |
 | 🎯 A goal stalled or set back | Small nudge ✨2 | Bless ✨4 or so |
 
@@ -157,6 +157,8 @@ Each card shows:
 - **Sick cards come first.** Nobody dies of an illness before their card has arrived and run its course. When a sick card comes, it matters.
 - **Leave 5-6 for good** is the most expensive card, and one of the most powerful: it clears the loan and keeps the collector away for 60 days.
 - **"Let it be" is a real choice.** You can't afford everything. Sometimes the right move is to save Grace for tomorrow's sick child.
+- **Some options differ in kind, not just price.** Food now feeds them today; 4Ps or a livelihood kit feeds them later, but not tonight. When neighbours chip in to clear a 5-6 loan, the family owes them instead of the lender: paid back, they become friends; fall behind, they fall out.
+- **Notice before they ask.** Every house and person panel shows **Signs of trouble**: going hungry, a 5-6 payment they can't make, rent owed, an untreated child, a stalling goal. Help that meets a sign before they ask earns more Trust than answering a request, gives ✨1 back, and is never favouritism. At high Trust some families stop asking about debts and goals: they trust you to see it.
 - **Two families at once.** Some mornings two families ask together. When you can't afford Full help for both, a note tells you so: choose who gets the full help and who gets less.
 - **A way out of 5-6 turned down** (let be, or left to run out) is not offered to that family again for 30 days. Their debt still plays out.
 
@@ -356,7 +358,7 @@ Every family has a **class**, shown in its family panel. It follows the income c
 
 ### Weeks 3–4: the hard choices
 15. Sooner or later two cards will arrive when you can only pay for one. **Sick cards first.**
-16. If a family keeps falling behind on the **5-6 loan**, the **Leave 5-6 for good** card (✨16) is worth saving for.
+16. If a family keeps falling behind on the **5-6 loan**, the **Leave 5-6 for good** card (✨12) is worth saving for.
 17. Around day 20–40 you'll see your first **ripples**: thank-you visits, or trouble returning.
 18. Open **📊 Data**. Compare the community's hunger and illness with the Philippine survey figures shown there.
 
