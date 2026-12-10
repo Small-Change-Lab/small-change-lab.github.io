@@ -1257,6 +1257,10 @@ button.primary {
 body.tray-open #armed {
   bottom: calc(var(--tb-h) + 104px + var(--sab));
 }
+body.armed-top #armed {
+  bottom: auto;
+  top: calc(var(--hud-h) + var(--sat) + 10px);
+}
 #armed .ai {
   font-size: 20px;
 }
@@ -2547,6 +2551,62 @@ body.insp-open:not(.mm-off) #insp {
 }
 #evl {
   z-index: 27;
+  /* solid, not --panel: it opens over the Data drawer, whose text and charts must not show through */
+  background: #23262e;
+  box-shadow:
+    0 0 0 100vmax rgba(8, 9, 12, 0.45),
+    var(--shadow);
+}
+/* The daily view of a statistic (statDailyOpen in life.js) */
+.evl-sum {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+}
+.evl-sum .mg b {
+  font-size: 17px;
+}
+.evl-chart {
+  margin: 10px 0 4px;
+  padding: 8px 8px 4px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+.evl-chart svg {
+  display: block;
+  width: 100%;
+  height: 64px;
+}
+.evl-axis {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 4px;
+  font-family: var(--mono);
+  font-size: 10.5px;
+  color: var(--faint);
+}
+.evl-days {
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 0;
+  font-size: 13px;
+}
+.evl-days li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 7px 2px;
+  border-bottom: 1px solid var(--line);
+}
+.evl-days li:last-child {
+  border-bottom: 0;
+}
+.evl-days span {
+  color: var(--muted);
+}
+.evl-days b {
+  font-family: var(--mono);
+  font-weight: 400;
 }
 .pc-head {
   display: flex;
