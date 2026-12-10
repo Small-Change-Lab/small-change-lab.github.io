@@ -36,6 +36,7 @@ From the title screen, press **Start** (or **New community** if you already have
 
 | Choice | Options | What it changes |
 |---|---|---|
+| **How it begins** | From nothing · Full purok | From nothing is the default until you have played one through to a barangay: see **Starting from nothing** below. Full purok starts with about 17 families and everything open |
 | **Community** | Ordinary informal settlement (iskwater) · Dumpsite community (like Smoky Mountain) 🔒 · Relocation site (far from Manila) 🔒 | The dumpsite has makeshift houses, more scavenging, less cash and more illness. The relocation site is described below |
 | **Era** | 2026 (today) | Laws and prices for that year. Only 2026 for now |
 | **Size** | 1 purok (~17 families) · 2 puroks (~34) · 4 puroks (~68) 🔒 | Bigger is richer but slower on older phones. Start with 1 |
@@ -50,6 +51,15 @@ The preview under the choices tells you how many families and people you'll get,
 The first time you start, a short **content note** appears. The game is made for adults (18+). It depicts poverty, hunger, illness, the deaths of adults and children, drug use, police killings, crime, sex work by adult women, and violence, including sexual violence, which is never described. None of it is shown in graphic detail. The residents are fictional; their conditions are drawn from research.
 
 **First game:** iskwater, 1 purok. Learn the rhythm before going bigger.
+
+**Starting from nothing.** A young couple arrives from the province because a townmate lives here. The land is almost empty: only their townmate's family, who run the sari-sari store. It opens with its own short clip (the empty land, the bus, the townmate, the bridge), then a three-step guide the first time: tap one of the couple, give them 🍚 Rice, and what the evening stop is. The story moves in four parts, and the game opens up as it goes:
+
+1. **Arrival.** The couple sleep under the bridge and do odd jobs. You have only 🍚 Rice, 💵 ₱500 and 🧰 Give a job.
+2. **A spot.** After about five days (sooner if one of them finds steady work), their townmate finds them a spot. They save about ₱1,000 for the "rights" and for tarp and scrap wood. 🙏 Bless adds ₱250 to the savings, and 🔨 Fix the house builds the shack at once. If the money isn't there in three weeks, they borrow it at 5-6.
+3. **Neighbours.** A brother or sister follows, then other families settle the empty lots, one every two to five days. With the first neighbours, Trust, the counts at the top and Medicine open. With the third, every family can ask you for help and Data opens. With the fifth, the morning paper opens.
+4. **A barangay.** At about 12 families (or day 60), every power and panel is open and the game plays as usual. The couple stay pinned 📌.
+
+Every evening at 8 PM the clock stops on **How the day went**: the couple's money, who worked and ate, and three danger meters (hunger, debt, home). Untick **Stop the clock every evening** on that card to turn it off. No typhoon, fire, outbreak or hard season comes before the shack is up. Starting from nothing always uses 1 purok and can't be combined with your own family; the relocation site always starts full.
 
 **Guide me through the first day** (a switch on the same sheet, on for your first game): time waits while a short tour shows you how to play. You meet a family, give Rice and bless a goal, then see the power groups, Grace and Trust, the side panels and the paper, and the speed and Skip time buttons. Your first request arrives the next morning; once you answer it, the guide ends and the community is yours. The first four days stay calm, with no typhoon, fire or outbreak. You can skip the guide at any time (tap **Skip the guide** twice).
 

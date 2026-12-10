@@ -5483,3 +5483,66 @@ body.cine-on :is(#hud, #rail, #toolbar, #minimap, #toasts, #insp, #obTip, #banne
 #chron .ch-aims li.bad b {
   color: #b3261e;
 }
+
+/* ===== origin.js: a game that starts from nothing. Parts of the screen stay hidden until the story opens them. ===== */
+body.og-no-log #rail [data-dr='balita'],
+body.og-no-data #rail [data-dr='datos'],
+body.og-no-skip #skipBtn,
+body.og-no-fast #speedSeg [data-s='20'],
+body.og-no-fast #speedSeg [data-s='60'],
+body.og-no-trust #mTrust,
+body.og-no-pills .pill,
+body.og-no-paper #chronBtn {
+  display: none !important;
+}
+.og-ppl {
+  margin: 0.4em 0 0.8em;
+  padding-left: 1.1em;
+}
+.og-trs {
+  list-style: none;
+  margin: 0.3em 0 0.8em;
+  padding: 0;
+  display: grid;
+  gap: 0.45em;
+}
+.og-tr {
+  display: grid;
+  grid-template-columns: 6.5em 1fr 6.5em;
+  align-items: center;
+  gap: 0.2em 0.6em;
+}
+.og-tr small {
+  grid-column: 1 / -1;
+  color: var(--muted);
+}
+.og-bar {
+  height: 10px;
+  border: 2px solid var(--ol);
+  border-radius: 99px;
+  background: var(--panel2);
+  overflow: hidden;
+}
+.og-bar i {
+  display: block;
+  height: 100%;
+  background: var(--good);
+}
+.og-watch .og-bar i {
+  background: var(--warn);
+}
+.og-bad .og-bar i {
+  background: var(--bad);
+}
+.og-ok b {
+  color: var(--good);
+}
+.og-watch b {
+  color: var(--warn);
+}
+.og-bad b {
+  color: var(--bad);
+}
+.og-pace {
+  margin: 0;
+}
