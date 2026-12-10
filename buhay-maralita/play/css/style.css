@@ -5547,6 +5547,30 @@ body.og-no-paper #chronBtn {
   margin: 0;
 }
 
+/* origin-morning.js: the couple's morning choice; origin-screen.js: their diary line on the evening card */
+.og-mo-opts {
+  display: grid;
+  gap: 8px;
+  margin: 10px 0 4px;
+}
+.og-mo-opt {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  text-align: left;
+  padding: 10px 12px;
+  line-height: 1.3;
+}
+.og-mo-opt small {
+  opacity: 0.8;
+  font-weight: normal;
+}
+.og-dy {
+  font-style: italic;
+  opacity: 0.9;
+}
+
 /* origin-new.js: the "New for you" card, and new buttons that glow until used */
 .og-new-list {
   list-style: none;
