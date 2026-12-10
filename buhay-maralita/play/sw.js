@@ -11,25 +11,32 @@ const CACHE = 'buhay-play';
 const BUNDLE = /\/js\/game\.[0-9a-f]+\.js$/;
 
 self.addEventListener('install', () => self.skipWaiting());
-self.addEventListener('activate', e => e.waitUntil(self.clients.claim()));
+self.addEventListener('activate', (e) => e.waitUntil(self.clients.claim()));
 
-self.addEventListener('fetch', e => {
+self.addEventListener('fetch', (e) => {
   const req = e.request;
   if (req.method !== 'GET' || new URL(req.url).origin !== location.origin) return;
-  e.respondWith((async () => {
-    try {
-      const res = await fetch(req, req.mode === 'navigate' ? { cache: 'no-cache' } : undefined);
-      if (res.ok && res.type === 'basic') {
-        const copy = res.clone(), cache = await caches.open(CACHE);
-        if (BUNDLE.test(req.url)) for (const k of await cache.keys()) if (BUNDLE.test(k.url) && k.url !== req.url) await cache.delete(k);
-        await cache.put(req, copy);
+  e.respondWith(
+    (async () => {
+      try {
+        const res = await fetch(req, req.mode === 'navigate' ? { cache: 'no-cache' } : undefined);
+        if (res.ok && res.type === 'basic') {
+          const copy = res.clone(),
+            cache = await caches.open(CACHE);
+          if (BUNDLE.test(req.url))
+            for (const k of await cache.keys()) if (BUNDLE.test(k.url) && k.url !== req.url) await cache.delete(k);
+          await cache.put(req, copy);
+        }
+        return res;
+      } catch (err) {
+        const hit = await caches.match(req, { ignoreSearch: req.mode === 'navigate' });
+        if (hit) return hit;
+        if (req.mode === 'navigate') {
+          const page = (await caches.match('./')) || (await caches.match('./index.html'));
+          if (page) return page;
+        }
+        throw err;
       }
-      return res;
-    } catch (err) {
-      const hit = await caches.match(req, { ignoreSearch: req.mode === 'navigate' });
-      if (hit) return hit;
-      if (req.mode === 'navigate') { const page = await caches.match('./') || await caches.match('./index.html'); if (page) return page; }
-      throw err;
-    }
-  })());
+    })(),
+  );
 });
