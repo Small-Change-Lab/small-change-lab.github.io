@@ -5546,3 +5546,45 @@ body.og-no-paper #chronBtn {
 .og-pace {
   margin: 0;
 }
+
+/* origin-new.js: the "New for you" card, and new buttons that glow until used */
+.og-new-list {
+  list-style: none;
+  margin: 8px 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+.og-new-list li {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  line-height: 1.35;
+}
+.og-new-list .og-ni {
+  font-size: 1.4em;
+  width: 1.6em;
+  text-align: center;
+  flex: none;
+}
+.og-glow {
+  animation: og-glow 1.6s ease-in-out infinite;
+  border-radius: 8px;
+}
+@keyframes og-glow {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(242, 176, 30, 0);
+  }
+  50% {
+    box-shadow:
+      0 0 0 3px rgba(242, 176, 30, 0.95),
+      0 0 14px 2px rgba(242, 176, 30, 0.6);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .og-glow {
+    animation: none;
+    box-shadow: 0 0 0 3px rgba(242, 176, 30, 0.95);
+  }
+}

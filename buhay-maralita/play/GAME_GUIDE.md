@@ -52,12 +52,12 @@ The first time you start, a short **content note** appears. The game is made for
 
 **First game:** iskwater, 1 purok. Learn the rhythm before going bigger.
 
-**Starting from nothing.** A young couple arrives from the province because a townmate lives here. The land is almost empty: only their townmate's family, who run the sari-sari store. It opens with its own short clip (the empty land, the bus, the townmate, the bridge), then a three-step guide the first time: tap one of the couple, give them 🍚 Rice, and what the evening stop is. The story moves in four parts, and the game opens up as it goes:
+**Starting from nothing.** A young couple arrives from the province because a townmate in the next barangay told them about empty land here. Nobody else lives there yet. It opens with its own short clip (the empty land, the bus, the townmate, the bridge), then a three-step guide the first time: tap one of the couple, give them 🍚 Rice, and what the evening stop is. The story moves in four parts, and the game opens up as it goes:
 
 1. **Arrival.** The couple sleep under the bridge and do odd jobs. You have only 🍚 Rice, 💵 ₱500 and 🧰 Give a job.
 2. **A spot.** After about five days (sooner if one of them finds steady work), their townmate finds them a spot. They save about ₱1,000 for the "rights" and for tarp and scrap wood. 🙏 Bless adds ₱250 to the savings, and 🔨 Fix the house builds the shack at once. If the money isn't there in three weeks, they borrow it at 5-6.
 3. **Neighbours.** A brother or sister follows, then other families settle the empty lots, one every two to five days. With the first neighbours, Trust, the counts at the top and Medicine open. With the third, every family can ask you for help and Data opens. With the fifth, the morning paper opens.
-4. **A barangay.** At about 12 families (or day 60), every power and panel is open and the game plays as usual. The couple stay pinned 📌.
+4. **A barangay.** At about 10 families (or day 60), every power and panel is open and the game plays as usual. The couple stay pinned 📌.
 
 Every evening at 8 PM the clock stops on **How the day went**: the couple's money, who worked and ate, and three danger meters (hunger, debt, home). Untick **Stop the clock every evening** on that card to turn it off. No typhoon, fire, outbreak or hard season comes before the shack is up. Starting from nothing always uses 1 purok and can't be combined with your own family; the relocation site always starts full.
 
