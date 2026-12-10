@@ -981,3 +981,9 @@ body.cine-on :is(#hud,#rail,#toolbar,#minimap,#toasts,#insp,#obTip,#banner,#puro
 #cine[data-mood="fiesta"] .ctint{background:linear-gradient(to bottom,rgba(255,210,90,.2),rgba(255,120,160,.1))}
 #cine[data-mood="haze"] .ctint{background:linear-gradient(to top,rgba(130,120,95,.4),rgba(110,105,95,.15))}
 #cine[data-mood=""] .ctint{opacity:0}
+/* aims on the newspaper: printed rows on the paper, not dark game panels */
+#chron .ch-aims{gap:0;margin:2px 0 6px}
+#chron .ch-aims li{background:none;border-radius:0;padding:5px 0;border-bottom:1px dashed #b9b0a1;color:#1a1817;font-size:13px;align-items:baseline}
+#chron .ch-aims li:last-child{border-bottom:0}
+#chron .ch-aims li b{white-space:nowrap;color:#1a1817}
+#chron .ch-aims li.good b{color:#1f7a3d}#chron .ch-aims li.bad b{color:#b3261e}
