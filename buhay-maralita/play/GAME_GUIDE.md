@@ -52,20 +52,20 @@ The first time you start, a short **content note** appears. The game is made for
 
 **First game:** iskwater, 1 purok. Learn the rhythm before going bigger.
 
-**Starting from nothing.** A young couple arrives from the province because a townmate in the next barangay told them about empty land here. Each game picks why they left (a typhoon, a debt at home, or her mother's medicine) and what she wants (a stall of her own, or to send money home). Nobody else lives there yet. It opens with its own short clip (the empty land, the bus, the townmate, the bridge), then a three-step guide the first time: tap one of the couple, give them 🍚 Rice, and what the evening stop is. The story moves in four parts, and the game opens up as it goes:
+**Starting from nothing.** A young couple arrives from the province because a townmate in the next barangay told them about empty land here. Each game picks why they left (a typhoon, a debt at home, or her mother's medicine) and what she wants (a stall of her own, or to send money home). Nobody else lives there yet. It opens with its own short clip (the empty land, the bus, the townmate, the bridge), then a three-step guide the first time: tap one of the couple, give them 🍚 Ayuda, and what the evening stop is. The story moves in four parts, and the game opens up as it goes:
 
-1. **Arrival.** The couple sleep under the bridge and do odd jobs. You have only 🍚 Rice, 💵 ₱500 and 🧰 Give a job. Each morning from day 2 (in parts 1 and 2), a small card asks what the couple do: take the 3 AM palengke job, pay the tanod or move on, buy a tarp before the rain, ask home for money, later buy cheap yero or borrow at 5-6. It is their choice, so it costs no Grace, and some choices move the story (a steady job brings the spot sooner).
-2. **A spot.** After two days (sooner if one of them finds steady work), their townmate finds them a spot. Their goals start now: hers is the spot, his is steady work. They save about ₱1,000 for the "rights" (paid to the man who says the land is his; he has a name, and comes back) and for tarp and scrap wood. 🙏 Bless adds ₱250 to the savings, 🔨 Fix the house builds the shack at once, and 🛖 Build a shack (a button on the couple's panel) lets you pick the lot: they pay what they can and Grace covers the rest. If the money isn't there in a week, they borrow it at 5-6.
+1. **Arrival.** The couple sleep under the bridge and do odd jobs. You have only 🍚 Ayuda (rice or ₱500, one free a day) and 🧰 Give a job (a hiring sign). Each morning from day 2 (in parts 1 and 2), a small card asks what the couple do: take the 3 AM palengke job, pay the tanod or move on, buy a tarp before the rain, ask home for money, later buy cheap yero or borrow at 5-6. It is their choice, so it costs no Grace, and some choices move the story (a steady job brings the spot sooner).
+2. **A spot.** After two days (sooner if one of them finds steady work), their townmate finds them a spot. Their goals start now: hers is the spot, his is steady work. They save about ₱1,000 for the "rights" (paid to the man who says the land is his; he has a name, and comes back) and for tarp and scrap wood. 🙏 Bless adds ₱250 to the savings, and 🔨 Fix the house (or 🛖 Build a shack on the couple's panel) builds the shack on their spot at once, in the material you choose. If the money isn't there in a week, they borrow it at 5-6.
 3. **Neighbours.** The townmate visits the new shack with rice. Then families settle the empty lots, one every one to three days, and each comes through someone already here: his brother or sister first, then a family that bought a lot from the land claimer, then cousins, co-workers, townmates who lost their homes to a typhoon, and renters. The Residents list says who brought them ("Ricky's cousin", "bought from Mang Tony"). The first three come with a choice: 🍚 welcome them (✨3), or let them find their way. What the street needs opens when the story needs it:
    - **The first neighbours:** Trust and the counts at the top (Trust doesn't move before it is shown, and helping the same family again isn't favouritism while there are fewer than 3 families).
    - **The first fever** (a newcomer's child): 💊 Medicine and the other care powers, and requests from every family. Nobody asks you for anything before this.
-   - **Work through a neighbour:** he gets steady work through someone here (or a co-worker of his moves in). 💰 ₱5,000, the Livelihood kit and 📊 Data open.
+   - **Work through a neighbour:** he gets steady work through someone here (or a co-worker of his moves in). ₱5,000 (in 🍚 Ayuda), the Livelihood kit and 📊 Data open.
    - **The claimer wants more** (about the fifth family): a monthly fee from every family, or a demolition crew. Pay this month for the street (✨10), or let them face him together: they pool up to ₱300 each and stand at his door. The morning paper and the whole-street powers open.
 4. **A barangay.** At about 10 families (or day 40), the families name their street, and a short clip shows how it grew, family by family. Then every power and panel is open and the game plays as usual. The couple stay pinned 📌, and the first year's aims start counting from this day.
 
 At 8 PM the clock stops on **How the day went**: the couple's money, who worked and ate, their newest diary line, and three danger meters (hunger, debt, home). In parts 1 and 2 it stops every evening; in part 3 only on a day with news (a new family, a story beat, or a meter getting worse). Untick **Stop the clock every evening** on that card to turn it off. When the story ends it turns off; **Settings → Stop every evening** turns it on in any game, for the family you follow (or your first pinned one). While the story runs, **Next day** sleeps through the night to 6 AM. The 20× and 60× speeds open only at part 4. When you are short of Grace, the power's tip and the message say how many hours until you have enough. No typhoon, fire, outbreak or hard season comes before the shack is up. Starting from nothing always uses 1 purok and can't be combined with your own family; the relocation site always starts full.
 
-**Guide me through the first day** (a switch on the same sheet, on for your first game): time waits while a short tour shows you how to play. You meet a family, give Rice and bless a goal, then see the power groups, Grace and Trust, the side panels and the paper, and the speed and Skip time buttons. Your first request arrives the next morning; once you answer it, the guide ends and the community is yours. The first four days stay calm, with no typhoon, fire or outbreak. You can skip the guide at any time (tap **Skip the guide** twice).
+**Guide me through the first day** (a switch on the same sheet, on for your first game): time waits while a short tour shows you how to play. You meet a family, give Ayuda and bless a goal, then see the power groups, whispers, Grace and Trust, the side panels and the paper, and the speed and Skip time buttons. Your first request arrives the next morning; once you answer it, the guide ends and the community is yours. The first four days stay calm, with no typhoon, fire or outbreak. You can skip the guide at any time (tap **Skip the guide** twice).
 
 ### Free game and Full game (Android app)
 The core game is free: the iskwater community at 1 or 2 puroks, every power, every request and every story. In the Android app, a one-time **Full game** purchase (₱149, no subscription, no ads) opens the choices marked 🔒:
@@ -231,6 +231,7 @@ Every power in normal play **helps**. Harmful powers (rain, flood, making people
 | 🛖 Build a shack | the family's money, then about ✨1 per ₱350 it is short | A button on a homeless family's panel (they sleep under the bridge, which is labelled on the map). Tap an empty lot; the shack goes up in about a day and the family moves in. Free of Grace in sandbox mode |
 | 🎒 Scholarship | ✨6 | A child aged 5–17 stays in school until 18 and can't drop out to work. Brings a dropout back, plus ₱1,000 for supplies |
 | 🎉 Hold a fiesta | ✨5 | Click the **host** family. A party on the court tonight (or tomorrow, if it's past 4 PM). The host pays up to 30% of its money (₱1,500 at most) and gains standing; at the end the guests make friends, and some go to work tired the next day (+1 Trust) |
+| 🔦 Tanod patrol | ✨5 | The tanods walk the lanes at night and the lamps and curtains get mended: fewer peepers and thefts for 10 days |
 
 ### Economy (T)
 | Power | Cost | Effect |
@@ -405,11 +406,11 @@ Every family has a **class**, shown in its family panel. It follows the income c
 ### Days 2–3: your first powers
 5. Grace starts at ✨28. You can spend some now, because Grace above ✨45 is wasted.
 6. Find someone with a 🎯 goal you like (a fishball cart is a good one) and **🙏 Bless** it (✨4).
-7. Find a family that's **short on food** (🍚 in the top bar shows who). Give them **🍚 Rice** (✨3).
+7. Find a family that's **short on food** (🍚 in the top bar shows who). Give them **🍚 Ayuda** (rice): one small ayuda a day is free.
 8. Don't help the same family again for two weeks unless they *ask*.
 
-### Day 4 onward: your first request
-9. Around day 4 the first **request card** arrives at 7 AM. Read **"If no one helps"** and tap **Why?** once to see the chain of causes.
+### Your first request
+9. With the guide on, the first **request card** arrives at 7 AM on day 2; without it, usually within the first few days. Read **"If no one helps"** and tap **Why?** once to see the chain of causes.
 10. If you have the Grace, choose **Full help**. That's how Grace and Trust come back.
 11. Read the morning paper each day. Look for **Because of you**.
 
@@ -494,9 +495,7 @@ Menu → **Settings**:
 
 | Tray | Help | Harm |
 |---|---|---|
-| Aid | 🍚 Rice (+5 kg) | 🐀 Rats in the rice (−5 kg) |
-| Aid | 💵 ₱500 | 👛 Lose ₱500 |
-| Aid | 💰 ₱5,000 | 🕳 Lose ₱5,000 |
+| Aid | 🍚 Ayuda (rice, ₱500 or ₱5,000, you choose) | 🐀 Take away (spoil the rice, or lose ₱500 or ₱5,000) |
 | Aid | 🧺 Relief at the court (choose the hour) | 🐀 Relief that runs out (only a quarter of the queue is served; the rest queued for nothing) |
 | Aid | 🎁 ₱500 for all | 💸 Everyone loses ₱500 |
 | Aid | 🙏 Bless a goal (+¼ of the goal, +10 days) | 🌀 Set back a goal (−¼, −10 days) |
@@ -506,6 +505,7 @@ Menu → **Settings**:
 | Health | 🧹 Clean-up drive (a stretch of canal, 30 days less disease) | 🗑 Dump trash in a stretch of canal (30 days more) |
 | Community | 🔨 Fix the house | 💥 Storm damage |
 | Community | 🎒 Scholarship (school + ₱1,000) | 🚸 Pull out of school |
+| Community | 🔦 Tanod patrol | 👀 A peeper about |
 | Community | 🎉 Fiesta at a host | 🥊 Fiesta that ends in a brawl at the same host's house (people hurt, the house damaged) |
 | Weather | ⛅ Stop rain | 🌧 Rain |
 | Weather | 🚰 End flood | 🌊 Flood |
