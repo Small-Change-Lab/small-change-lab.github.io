@@ -1,0 +1,544 @@
+/* brand.css — The look of Buhay Maralita: a sari-sari store (docs/BRAND.md). Loaded after style.css, which holds the layout.
+   Painted board: the HUD, the rail, the title. Pad paper (the lista): everything you read. Sachets: the powers. */
+
+/* the Grace candle: the sparkles character, wherever the game writes a price (tools/brand-font.py) */
+@font-face {
+  font-family: 'Work Sans';
+  font-weight: 400;
+  src: url('fonts/grace.ttf') format('truetype');
+  unicode-range: U+2728, U+FE0E;
+}
+@font-face {
+  font-family: 'Work Sans';
+  font-weight: 500;
+  src: url('fonts/grace.ttf') format('truetype');
+  unicode-range: U+2728, U+FE0E;
+}
+@font-face {
+  font-family: 'Work Sans';
+  font-weight: 600;
+  src: url('fonts/grace.ttf') format('truetype');
+  unicode-range: U+2728, U+FE0E;
+}
+@font-face {
+  font-family: 'Work Sans';
+  font-weight: 700;
+  src: url('fonts/grace.ttf') format('truetype');
+  unicode-range: U+2728, U+FE0E;
+}
+@font-face {
+  font-family: 'Work Sans';
+  font-weight: 800;
+  src: url('fonts/grace.ttf') format('truetype');
+  unicode-range: U+2728, U+FE0E;
+}
+@font-face {
+  font-family: 'Bungee';
+  font-weight: 400;
+  src: url('fonts/grace.ttf') format('truetype');
+  unicode-range: U+2728, U+FE0E;
+}
+
+/* ---- painted board ---- */
+#hud,
+#rail,
+.mm-zoom,
+#armed,
+#tip,
+#rotate,
+#cine,
+.modal .box.title,
+.lang-sw {
+  --panel: var(--pintura);
+  --panel2: #284945;
+  --ink: var(--puti);
+  --muted: #c8d9d2;
+  --faint: #c8d9d2;
+  --mark: var(--sikat);
+  --inset: #223e3a;
+  --focus: var(--puti);
+  --good: #abd8b3;
+  --bad: #eeb4ab;
+  --warn: var(--sikat);
+  --line: #537a75;
+  color: var(--ink);
+}
+#hud {
+  border-bottom: 3px solid var(--tinta);
+  box-shadow: inset 0 -3px 0 var(--sikat);
+}
+#hud .ibtn,
+#rail .ibtn {
+  border-color: transparent;
+  background: transparent;
+  box-shadow: none;
+}
+#hud .ibtn:hover,
+#rail .ibtn:hover {
+  background: var(--panel2);
+}
+#hud .ibtn[aria-pressed='true'],
+#rail .ibtn[aria-pressed='true'] {
+  background: var(--sikat);
+  color: var(--tinta);
+}
+#rail {
+  padding: 6px;
+  gap: 2px;
+}
+/* numbers painted straight on the board: no capsules */
+.pill,
+.meter {
+  border-color: transparent;
+  background: none;
+  border-radius: 4px;
+}
+.pill:hover {
+  background: var(--panel2);
+  border-color: transparent;
+}
+.pill i,
+.meter i {
+  display: grid;
+}
+.pill b,
+.meter b {
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+.meter .mbar {
+  border-radius: 2px;
+  border-color: var(--tinta);
+}
+.meter .mfl {
+  background: var(--sikat);
+}
+.meter .mfl.trust {
+  background: var(--puti);
+}
+.seg {
+  border-color: var(--tinta);
+}
+.seg button {
+  font-variant-numeric: tabular-nums;
+}
+.seg button[aria-pressed='true'] {
+  color: var(--tinta);
+}
+#chronBtn em,
+#whBtn em {
+  color: var(--puti);
+  background: var(--pula);
+}
+#tip {
+  background: var(--tinta);
+}
+
+/* ---- icons ---- */
+.ic {
+  width: 1.25em;
+  height: 1.25em;
+  display: block;
+  fill: currentColor;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+symbol .k {
+  fill: none;
+  stroke: var(--cut, var(--pintura));
+  stroke-width: 1.8;
+}
+symbol circle[r='3.5'] ~ path {
+  stroke-width: 1.2;
+}
+#rail .ibtn .ic,
+.cat .ic {
+  width: 22px;
+  height: 22px;
+}
+
+/* ---- pad paper: grade-one ruled pad, blue ballpen ---- */
+.drawer,
+#insp,
+.modal .box:not(.title),
+.popcard,
+#skipMenu,
+#wmenu,
+#purokMenu,
+#whybox {
+  background: var(--papel);
+  color: var(--ink);
+}
+.drawer .dh,
+#inspHead,
+.modal .box:not(.title) > h3:first-child,
+.sheet-t,
+.pc-head {
+  background: repeating-linear-gradient(
+    var(--papel) 0 11px,
+    #b9cad6 11px 12px,
+    var(--papel) 12px 23px,
+    #dabcb7 23px 24px
+  );
+}
+.drawer .dh,
+#inspHead {
+  border-bottom-color: var(--pula);
+}
+.modal .box:not(.title) {
+  border: 2px solid var(--tinta);
+  box-shadow: 0 12px 40px rgba(10, 16, 34, 0.5);
+}
+.modal {
+  background: rgba(30, 34, 38, 0.7);
+}
+.drawer .dh h2,
+.modal h3,
+.sheet-t {
+  color: var(--pula);
+}
+.drawer .dh h2,
+.ih h3,
+.ih .role,
+.pc-title b {
+  background: var(--papel);
+  width: fit-content;
+  padding: 0 4px;
+}
+.ih h3,
+.ih .role {
+  max-width: 100%;
+  margin-left: -4px;
+}
+.sheet-t,
+.modal .box:not(.title) > h3:first-child {
+  background: none;
+  border-bottom: 2px solid var(--pula);
+  padding-bottom: 6px;
+}
+.btn-primary,
+button.primary {
+  color: var(--tinta);
+}
+.etoast {
+  border-width: 2px 2px 2px 6px;
+}
+.etoast.pkcard {
+  border-left-color: var(--pula);
+}
+.pkcard .pk-t b {
+  color: var(--pula);
+}
+.pkcard .pkopt:nth-child(2):not(.ghost) {
+  background: var(--pintura);
+  color: var(--puti);
+}
+.chip {
+  background: var(--panel2);
+  border-color: var(--line);
+  border-radius: 4px;
+}
+#hud .chip {
+  background: none;
+  border-color: transparent;
+}
+#chron {
+  background: #d7d0c3;
+}
+#chron .cn-head .x {
+  background: none;
+}
+
+/* ---- powers: sachets hanging from a string ---- */
+#cats {
+  position: relative;
+  background: none;
+  border: 0;
+  box-shadow: none;
+  padding: 7px 0 0;
+}
+#cats::before {
+  content: '';
+  position: absolute;
+  inset: 3px -10px auto;
+  border-top: 3px solid var(--tinta);
+}
+.cat[data-cat='aid'],
+#tray[data-pack='aid'] {
+  --pk: #7f463e;
+}
+.cat[data-cat='care'],
+#tray[data-pack='care'] {
+  --pk: #346440;
+}
+.cat[data-cat='community'],
+#tray[data-pack='community'] {
+  --pk: #335b83;
+}
+.cat[data-cat='weather'],
+#tray[data-pack='weather'] {
+  --pk: #5f4d7e;
+}
+.cat[data-cat='economy'],
+#tray[data-pack='economy'] {
+  --pk: #754f21;
+}
+.cat[data-cat='favor'],
+#tray[data-pack='favor'] {
+  --pk: #7b445a;
+}
+.cat {
+  --pk: var(--tinta);
+  isolation: isolate;
+  border: 0;
+  background: none;
+  color: var(--puti);
+  height: 60px;
+  filter: drop-shadow(0 2px 1px rgba(22, 33, 63, 0.55));
+}
+.cat .ci {
+  --cut: var(--pk);
+}
+.cat::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  /* crimped seals top and bottom, a band of white above the name */
+  background:
+    repeating-linear-gradient(90deg, rgba(240, 235, 223, 0.2) 0 2px, transparent 2px 6px) top / 100% 9px no-repeat,
+    repeating-linear-gradient(90deg, rgba(240, 235, 223, 0.2) 0 2px, transparent 2px 6px) bottom / 100% 7px no-repeat,
+    var(--pk);
+  -webkit-mask:
+    conic-gradient(from 135deg at top, transparent, #000 1deg 89deg, transparent 90deg) top / 8px 51% repeat-x,
+    conic-gradient(from -45deg at bottom, transparent, #000 1deg 89deg, transparent 90deg) bottom / 8px 51% repeat-x;
+  mask:
+    conic-gradient(from 135deg at top, transparent, #000 1deg 89deg, transparent 90deg) top / 8px 51% repeat-x,
+    conic-gradient(from -45deg at bottom, transparent, #000 1deg 89deg, transparent 90deg) bottom / 8px 51% repeat-x;
+}
+.cat:hover {
+  filter: drop-shadow(0 4px 1px rgba(22, 33, 63, 0.6)) brightness(1.1);
+}
+.cat[aria-pressed='true'] {
+  background: none;
+  color: var(--tinta);
+}
+.cat[aria-pressed='true']::before {
+  background-color: var(--sikat);
+}
+.cat[aria-pressed='true'] .ci {
+  --cut: var(--sikat);
+}
+.cat kbd {
+  top: 9px;
+  background: none;
+  border: 0;
+  color: inherit;
+  opacity: 0.8;
+}
+.cat .cs {
+  bottom: 2px;
+  background: var(--tinta);
+}
+#tray {
+  background: none;
+  border: 0;
+  box-shadow: none;
+  border-top: 3px solid var(--tinta);
+  border-radius: 0;
+  padding: 0 4px 4px;
+}
+.pw {
+  --mark: var(--puti);
+  border: 2px solid var(--pk, var(--tinta));
+  border-radius: 0 0 3px 3px;
+  height: 72px;
+  padding-top: 15px;
+  background:
+    repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.22) 0 2px, transparent 2px 6px) top / 100% 15px no-repeat,
+    linear-gradient(var(--pk, var(--tinta)) 15px, var(--papel) 15px);
+}
+.pw:disabled {
+  opacity: 1;
+  color: #787165;
+}
+.pw:disabled .pi {
+  filter: grayscale(1) opacity(0.55);
+}
+.pw[aria-pressed='true'] {
+  background: linear-gradient(var(--pk) 15px, var(--sikat) 15px);
+}
+.pw .pc,
+.pw[aria-pressed='true'] .pc,
+.pw.short .pc {
+  color: var(--puti);
+  top: 0;
+  font-size: 10.5px;
+}
+.pw kbd {
+  top: -1px;
+  background: none;
+  border: 0;
+  color: var(--puti);
+}
+.pw .ps {
+  color: var(--bad);
+}
+
+/* ---- the title: the store front ---- */
+.modal.is-title {
+  background: linear-gradient(rgba(30, 34, 38, 0.55), rgba(30, 34, 38, 0.8));
+}
+.modal.is-title::before {
+  content: '';
+  position: fixed;
+  inset: 0 0 auto;
+  height: calc(40px + var(--sat));
+  background: repeating-linear-gradient(90deg, var(--pula) 0 44px, var(--papel) 44px 88px);
+  -webkit-mask:
+    linear-gradient(#000 0 0) top / 100% calc(100% - 22px) no-repeat,
+    radial-gradient(22px at 50% 0, #000 98%, transparent) 0 100% / 44px 22px repeat-x;
+  mask:
+    linear-gradient(#000 0 0) top / 100% calc(100% - 22px) no-repeat,
+    radial-gradient(22px at 50% 0, #000 98%, transparent) 0 100% / 44px 22px repeat-x;
+}
+.ts-title {
+  margin: 0 0 8px;
+  text-shadow: none;
+}
+.ts-title img {
+  display: block;
+  width: min(390px, 72vh, 100%);
+  height: auto;
+  margin: 0 auto;
+}
+.modal .ts-tag {
+  margin-bottom: 16px;
+}
+.modal .box.title .btn-second {
+  background: var(--papel);
+  color: var(--tinta);
+}
+.lang-sw {
+  background: var(--tinta);
+}
+
+/* behind the title, only the town: none of the game's own controls show through */
+body:has(.modal.is-title:not([hidden])) :is(#hud, #rail, #toolbar, #minimap, #toasts) {
+  visibility: hidden;
+}
+/* small labels are cut square, like price tags */
+.filters button,
+.rs-chip,
+.rs-badge,
+.whybtn,
+.chips button {
+  border-radius: 4px;
+}
+/* quiet blue, the colour of what is simplified or a note */
+.rs-badge.st-simplified {
+  color: var(--bolpen);
+}
+#muteBtn[aria-pressed='true'] .ic {
+  opacity: 0.45;
+}
+.chip {
+  color: var(--ink);
+}
+/* ---- yellow is kept for the one thing to press, or the thing chosen now ---- */
+.chip.follow {
+  background: var(--pintura);
+  border-color: var(--tinta);
+  color: var(--puti);
+}
+#hud .clk {
+  color: var(--puti);
+}
+.toast,
+#obTip .ctext {
+  background: var(--papel);
+  color: var(--tinta);
+  border-top: 5px solid var(--pula);
+}
+#obTip p {
+  color: var(--tinta);
+}
+#obTip .rowbtns button.primary {
+  background: var(--sikat);
+  color: var(--tinta);
+  border: 2px solid var(--tinta);
+  border-radius: 4px;
+}
+#obTip .rowbtns #obSkip {
+  color: var(--muted);
+  opacity: 1;
+}
+[data-pick][aria-pressed='true'],
+.chips button[aria-pressed='true'] {
+  background: var(--sel);
+  border-color: var(--tinta);
+  box-shadow: inset 0 0 0 1px var(--tinta);
+  color: var(--tinta);
+}
+/* what the guide points at: red on a white line, so it shows on paper, paint and the map */
+.ob-hl {
+  outline: 3px solid var(--pula) !important;
+  box-shadow: 0 0 0 3px var(--puti) !important;
+}
+.gbar {
+  background: #ada490;
+}
+/* the desktop HUD shows the full date; "Day 4" alone is for phones */
+@media (min-height: 620.01px) and (min-width: 760.01px) {
+  #dayShort {
+    display: none;
+  }
+}
+
+/* ---- phones: one thing on top at a time ---- */
+@media (max-height: 620px), (max-width: 760px) {
+  body.drawer-open #toolbar {
+    visibility: hidden;
+  }
+  #tray {
+    margin-left: calc(var(--rail-w) + 10px);
+    max-width: calc(100vw - 2 * var(--rail-w) - 120px);
+  }
+  body:is(.insp-open, .drawer-open) .toast {
+    left: auto;
+    right: var(--edge-r);
+    transform: none;
+    max-width: 44vw;
+  }
+  #skipMenu {
+    z-index: 30;
+  }
+}
+/* a resident on a phone: their goal and the help for it, without scrolling */
+@media (max-height: 420px) and (min-width: 790px) {
+  #insp,
+  body.insp-open:not(.mm-off) #insp {
+    width: calc(100vw - var(--dr-l) - var(--pk-w) - var(--edge-r) - 6px);
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+  .goal .gt {
+    flex-direction: column;
+    gap: 0;
+  }
+  #insp .iact {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  #insp .iact button {
+    white-space: normal;
+    line-height: 1.15;
+    padding: 4px;
+    min-height: 44px;
+  }
+  .itabs {
+    padding-right: 0;
+    margin-right: 46px;
+  }
+}

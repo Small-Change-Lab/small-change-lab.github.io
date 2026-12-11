@@ -9,16 +9,37 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="theme-color" content="#0c0d11">
+<meta name="theme-color" content="#345b56">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
 <link rel="preload" href="css/fonts/Bungee-400-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="css/fonts/WorkSans-var-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/fonts/fonts.css?v=90cc9156">
-<link rel="stylesheet" href="css/style.css?v=3b00861b">
+<link rel="stylesheet" href="css/style.css?v=d20dc827">
+<link rel="stylesheet" href="css/brand.css?v=8e683d05">
 </head>
 <body>
+<!-- Interface icons, in one hand-cut style (docs/BRAND.md). Use: <svg class="ic"><use href="#i-NAME"/></svg> -->
+<svg hidden aria-hidden="true">
+<symbol id="i-people" viewBox="0 0 24 24"><circle cx="8.5" cy="8" r="3.5"/><path d="M2 20c0-5 3-7 6.500-7s6.500 2 6.500 7zM15 5a3.200 3.200 0 1 1 1 6M17.500 13.500c3 .6 4.500 3 4.500 6.500h-3.500"/></symbol>
+<symbol id="i-data" viewBox="0 0 24 24"><path d="M3 20V12h4.500v8zM9.800 20V4h4.500v16zM16.600 20V8.500H21V20z"/></symbol>
+<symbol id="i-log" viewBox="0 0 24 24"><path d="M5 2.500h14v19l-2.300-1.800-2.400 1.800-2.300-1.800-2.300 1.800-2.400-1.800L5 21.500z"/><path class="k" d="M8.500 8h7M8.500 12h7M8.500 16h4"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6C9 3.500 5.500 3.500 2.500 4.500v14c3-1 6.500-1 9.500 1.500 3-2.500 6.500-2.500 9.500-1.500v-14C18.500 3.500 15 3.500 12 6z"/><path class="k" d="M12 6v14"/></symbol>
+<symbol id="i-grace" viewBox="0 0 24 24"><path stroke-width="0.6" d="M12 1.5C14.6 4.4 15.8 6.2 15.8 8A3.8 3.8 0 0 1 8.2 8C8.2 6.2 9.4 4.4 12 1.5zM8 13.5H16V19.5H8zM5.5 20.5H18.5V22.5H5.5z"/></symbol>
+<symbol id="i-trust" viewBox="0 0 24 24"><path d="M12 20.500C5 15.500 2 12 2 8.300 2 3 9 1.800 12 6.500 15 1.800 22 3 22 8.300c0 3.700-3 7.200-10 12.200z"/></symbol>
+<symbol id="i-food" viewBox="0 0 24 24"><path d="M2.500 11.500h19c0 5-3 8.500-7 9h-5c-4-.5-7-4-7-9z"/><path d="M5 11c0-4 3-6.500 7-6.500s7 2.500 7 6.500"/></symbol>
+<symbol id="i-sick" viewBox="0 0 24 24"><path d="M9.500 3h5v6.500H21v5h-6.500V21h-5v-6.500H3v-5h6.500z"/></symbol>
+<symbol id="i-dead" viewBox="0 0 24 24"><path d="M10 2h4v5.500h5v4h-5V22h-4V11.500H5v-4h5z"/></symbol>
+<symbol id="i-paper" viewBox="0 0 24 24"><path d="M3 4h14v16H5a2 2 0 0 1-2-2zM17 8h4v10a2 2 0 0 1-4 0z"/><path class="k" d="M6 8h8M6 12h3.500M6 16h3.500M12 12h2v4h-2z"/></symbol>
+<symbol id="i-aid" viewBox="0 0 24 24"><path d="M7 7C3 10 2.500 15 4 20.500h16C21.500 15 21 10 17 7z"/><path d="M7 7 5.500 2.500h13L17 7z"/><path class="k" d="M8.500 14.500h7M8.500 17h7"/></symbol>
+<symbol id="i-care" viewBox="0 0 24 24"><path d="M8 2h8v4l2 3v12.500H6V9l2-3z"/><path class="k" d="M12 11.500v6M9 14.500h6"/></symbol>
+<symbol id="i-community" viewBox="0 0 24 24"><path d="M1.500 11.500 7 6l5 5v10H3v-9.500z"/><path d="M11 8.500 16.500 3l6 6.500H21V21h-9V11z"/><path class="k" d="M6 21v-5h3v5M15.500 13h2.500"/></symbol>
+<symbol id="i-weather" viewBox="0 0 24 24"><path d="M6 15a4.500 4.500 0 0 1 0-9 6 6 0 0 1 11.500 1.500A3.800 3.800 0 0 1 18 15z"/><path d="M8 18l-1 3.500M13 18l-1 3.500M18 18l-1 3.500"/></symbol>
+<symbol id="i-economy" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path class="k" d="M9.500 18V6.500h3.200a3.200 3.200 0 0 1 0 6.400H9.500M7 8.600h10M7 10.800h10"/></symbol>
+<symbol id="i-bell" viewBox="0 0 24 24"><path d="M5 17c1.500-2 1.500-4 1.500-7a5.500 5.500 0 0 1 11 0c0 3 0 5 1.500 7zM10 20.500h4"/></symbol>
+<symbol id="i-favor" viewBox="0 0 24 24"><path d="M12 1.800l3.100 6.600 7.100.9-5.200 5 1.400 7.100L12 17.900l-6.400 3.500L7 14.300l-5.200-5 7.100-.9z"/></symbol>
+</svg>
 <canvas id="cv" data-i18n-aria="ui.mapAria" aria-label="Map of the community, with residents moving through their day"></canvas>
 
 <!-- Top HUD -->
@@ -35,25 +56,25 @@
   <button class="ibtn" id="skipBtn" aria-haspopup="true" data-i18n-title="skip.title" title="Laktawan ang oras">⏭</button>
   <div class="grow"></div>
   <div class="meters" id="meters">
-    <div class="meter" id="mGrace" role="img"><i aria-hidden="true">✨</i><span class="ml" data-i18n="hud.grace">Biyaya</span><div class="mbar"><div class="mfl" id="graceFl"></div></div><b id="graceN">70</b></div>
-    <div class="meter" id="mTrust" role="img"><i aria-hidden="true">🤝</i><span class="ml" data-i18n="hud.trust">Tiwala</span><div class="mbar"><div class="mfl trust" id="trustFl"></div></div><b id="trustN">50</b></div>
+    <div class="meter" id="mGrace" role="img"><i aria-hidden="true"><svg class="ic"><use href="#i-grace"/></svg></i><span class="ml" data-i18n="hud.grace">Biyaya</span><div class="mbar"><div class="mfl" id="graceFl"></div></div><b id="graceN">70</b></div>
+    <div class="meter" id="mTrust" role="img"><i aria-hidden="true"><svg class="ic"><use href="#i-trust"/></svg></i><span class="ml" data-i18n="hud.trust">Tiwala</span><div class="mbar"><div class="mfl trust" id="trustFl"></div></div><b id="trustN">50</b></div>
   </div>
   <div class="pills">
-    <button class="pill pill-pop" data-pill="pamumuhay" data-i18n-title="hdr.pop" title="Populasyon"><i aria-hidden="true">👥</i><b id="hPop">0</b></button>
-    <button class="pill" data-pill="ekonomiya" data-i18n-title="hdr.hungry" title="Kulang sa kain"><i aria-hidden="true">🍚</i><b id="hHungry">0%</b></button>
-    <button class="pill" data-pill="kalusugan" data-i18n-title="hdr.sick" title="May sakit"><i aria-hidden="true">🤒</i><b id="hSick">0</b></button>
-    <button class="pill pill-dead" data-pill="pamumuhay" data-i18n-title="hdr.dead" title="Namatay"><i aria-hidden="true">✝</i><b id="hDead">0</b></button>
+    <button class="pill pill-pop" data-pill="pamumuhay" data-i18n-title="hdr.pop" title="Populasyon"><i aria-hidden="true"><svg class="ic"><use href="#i-people"/></svg></i><b id="hPop">0</b></button>
+    <button class="pill" data-pill="ekonomiya" data-i18n-title="hdr.hungry" title="Kulang sa kain"><i aria-hidden="true"><svg class="ic"><use href="#i-food"/></svg></i><b id="hHungry">0%</b></button>
+    <button class="pill" data-pill="kalusugan" data-i18n-title="hdr.sick" title="May sakit"><i aria-hidden="true"><svg class="ic"><use href="#i-sick"/></svg></i><b id="hSick">0</b></button>
+    <button class="pill pill-dead" data-pill="pamumuhay" data-i18n-title="hdr.dead" title="Namatay"><i aria-hidden="true"><svg class="ic"><use href="#i-dead"/></svg></i><b id="hDead">0</b></button>
   </div>
-  <button class="ibtn" id="chronBtn" data-i18n-title="chron.open" title="Balita ng San Isidro (N)"><span aria-hidden="true">📰</span><em id="chronN"></em></button>
-  <button class="ibtn" id="muteBtn" aria-pressed="false" data-i18n-title="ui.muteTitle" title="Event toasts">🔔</button>
+  <button class="ibtn" id="chronBtn" data-i18n-title="chron.open" title="Balita ng San Isidro (N)"><span aria-hidden="true"><svg class="ic"><use href="#i-paper"/></svg></span><em id="chronN"></em></button>
+  <button class="ibtn" id="muteBtn" aria-pressed="false" data-i18n-title="ui.muteTitle" title="Event toasts"><svg class="ic"><use href="#i-bell"/></svg></button>
 </header>
 
 <!-- Left rail -->
 <nav id="rail" data-i18n-aria="ui.railAria" aria-label="Panels">
-  <button class="ibtn" data-dr="people" data-i18n-title="dr.people.t" title="Mga Residente (R)"><span aria-hidden="true">👥</span></button>
-  <button class="ibtn" data-dr="datos" data-i18n-title="dr.datos.t" title="Datos (C)"><span aria-hidden="true">📊</span></button>
-  <button class="ibtn" data-dr="balita" data-i18n-title="dr.balita.t" title="Balita (L)"><span aria-hidden="true">📜</span></button>
-  <button class="ibtn" data-dr="refs" data-i18n-title="dr.refs.t" title="Pananaliksik"><span aria-hidden="true">📚</span></button>
+  <button class="ibtn" data-dr="people" data-i18n-title="dr.people.t" title="Mga Residente (R)"><span aria-hidden="true"><svg class="ic"><use href="#i-people"/></svg></span></button>
+  <button class="ibtn" data-dr="datos" data-i18n-title="dr.datos.t" title="Datos (C)"><span aria-hidden="true"><svg class="ic"><use href="#i-data"/></svg></span></button>
+  <button class="ibtn" data-dr="balita" data-i18n-title="dr.balita.t" title="Balita (L)"><span aria-hidden="true"><svg class="ic"><use href="#i-log"/></svg></span></button>
+  <button class="ibtn" data-dr="refs" data-i18n-title="dr.refs.t" title="Pananaliksik"><span aria-hidden="true"><svg class="ic"><use href="#i-book"/></svg></span></button>
 </nav>
 
 <!-- Drawers -->
@@ -123,7 +144,7 @@
 <!-- Phones in portrait: the game is landscape only (device.js shows this and pauses) -->
 <div id="rotate" role="alertdialog" aria-live="assertive" aria-labelledby="rotT" hidden>
   <svg class="rot-ico" viewBox="0 0 120 120" width="120" height="120" aria-hidden="true">
-    <g class="rot-arc"><path d="M22 40 A44 44 0 0 1 84 22" fill="none" stroke="#f2b01e" stroke-width="5" stroke-linecap="round"/><path d="M84 8 L86 24 L70 26" fill="none" stroke="#f2b01e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g class="rot-arc"><path d="M22 40 A44 44 0 0 1 84 22" fill="none" stroke="#e3b662" stroke-width="5" stroke-linecap="round"/><path d="M84 8 L86 24 L70 26" fill="none" stroke="#e3b662" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g>
     <g class="rot-phone"><rect x="40" y="26" width="40" height="68" rx="8" fill="#23262e" stroke="#f1ebe2" stroke-width="4"/><rect x="46" y="36" width="28" height="44" rx="2" fill="#0c0d11"/><circle cx="60" cy="87" r="2.6" fill="#f1ebe2"/></g>
   </svg>
   <h2 id="rotT" data-i18n="rot.title">Ikiling ang telepono</h2>
@@ -133,6 +154,6 @@
 </div>
 
 
-<script src="js/game.11c7dfdc.js"></script>
+<script src="js/game.c417bb1b.js"></script>
 </body>
 </html>
