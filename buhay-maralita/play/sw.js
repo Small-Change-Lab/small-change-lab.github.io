@@ -3,7 +3,7 @@
 //
 // Network first: when online, every file comes fresh from the site (the page is revalidated, not taken from the
 // browser's 10-minute cache), so a new release is used at once. A copy of each file is kept, and used only offline.
-// Old game bundles (js/game.<hash>.js) are removed from the copy when a new one arrives.
+// Old game bundles (js/game.<hash>.js), and old copies of a css file stamped ?v=<hash>, are removed from the copy when a new one arrives.
 // Registered by js/device.js on https only, and never inside the Android app (Capacitor).
 'use strict';
 
@@ -25,6 +25,12 @@ self.addEventListener('fetch', (e) => {
             cache = await caches.open(CACHE);
           if (BUNDLE.test(req.url))
             for (const k of await cache.keys()) if (BUNDLE.test(k.url) && k.url !== req.url) await cache.delete(k);
+          const u = new URL(req.url);
+          if (/\.css$/.test(u.pathname) && u.searchParams.has('v'))
+            for (const k of await cache.keys()) {
+              const o = new URL(k.url);
+              if (o.pathname === u.pathname && o.search !== u.search) await cache.delete(k);
+            }
           await cache.put(req, copy);
         }
         return res;
