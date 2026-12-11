@@ -95,7 +95,7 @@ summary:focus-visible {
 }
 kbd {
   font-family: var(--mono);
-  font-size: 10.5px;
+  font-size: 11px;
   background: var(--panel2);
   border: 1px solid var(--ol);
   border-radius: 4px;
@@ -646,7 +646,7 @@ body.armed.armed-bad #cv {
 }
 .diary time {
   font-family: var(--mono);
-  font-size: 10.5px;
+  font-size: 11px;
   color: var(--faint);
   margin-right: 6px;
 }
@@ -667,7 +667,7 @@ td {
   white-space: nowrap;
 }
 th {
-  font-size: 10.5px;
+  font-size: 11px;
   color: var(--muted);
   font-weight: 600;
   text-transform: uppercase;
@@ -763,7 +763,7 @@ td.n {
 }
 .st small {
   display: block;
-  font-size: 10.5px;
+  font-size: 11px;
   color: var(--faint);
   margin-top: 2px;
 }
@@ -786,7 +786,7 @@ td.n {
 }
 .log li time {
   font-family: var(--mono);
-  font-size: 10.5px;
+  font-size: 11px;
   color: var(--faint);
   padding-top: 2px;
   white-space: nowrap;
@@ -1162,7 +1162,7 @@ button.primary {
   padding: 1px 7px;
   border-radius: 99px;
   border: 1.5px solid currentColor;
-  font-size: 10.5px;
+  font-size: 11px;
   font-weight: 700;
   white-space: nowrap;
 }
@@ -1360,7 +1360,7 @@ body.armed-top #armed {
   position: absolute;
   top: 2px;
   right: 3px;
-  font-size: 9px;
+  font-size: 11px;
   padding: 0 3px;
 }
 .cat .cs {
@@ -1368,7 +1368,7 @@ body.armed-top #armed {
   bottom: -9px;
   left: 50%;
   transform: translateX(-50%);
-  font-size: 10px;
+  font-size: 11px;
   font-weight: 700;
   background: #000;
   color: var(--mark);
@@ -1428,7 +1428,7 @@ body.armed-top #armed {
   white-space: nowrap;
 }
 .pw .ps {
-  font-size: 10px;
+  font-size: 11px;
   color: var(--mark);
   font-weight: 700;
   max-width: 90px;
@@ -1446,7 +1446,7 @@ body.armed-top #armed {
   position: absolute;
   top: 2px;
   right: 3px;
-  font-size: 9px;
+  font-size: 11px;
   padding: 0 3px;
 }
 
@@ -1583,7 +1583,9 @@ body.mm-off #mini {
   background: var(--panel2);
 }
 body.insp-open:not(.mm-off) #insp {
-  max-height: calc(100dvh - var(--hud-h) - var(--sat) - 150px);
+  max-height: calc(
+    100dvh - var(--hud-h) - var(--sat) - 222px
+  ); /* stops above the zoom buttons that sit over the minimap */
 }
 
 /* ---- modal ---- */
@@ -1763,7 +1765,7 @@ body.insp-open:not(.mm-off) #insp {
   font-size: 14px;
 }
 .meter .ml {
-  font-size: 10.5px;
+  font-size: 11px;
   font-weight: 700;
   color: var(--muted);
   text-transform: uppercase;
@@ -1810,7 +1812,7 @@ body.insp-open:not(.mm-off) #insp {
   background: var(--bad);
   color: #111;
   border: 2px solid var(--ol);
-  font: 700 10px/13px var(--mono);
+  font: 700 11px/13px var(--mono);
   font-style: normal;
   text-align: center;
   padding: 0 3px;
@@ -1833,7 +1835,7 @@ body.insp-open:not(.mm-off) #insp {
   position: absolute;
   top: 2px;
   left: 4px;
-  font-size: 9.5px;
+  font-size: 11px;
   font-weight: 700;
   color: var(--mark);
   font-family: var(--mono);
@@ -1954,7 +1956,7 @@ body.insp-open:not(.mm-off) #insp {
   inset: 0;
   display: grid;
   place-items: center;
-  font: 700 9.5px/1 var(--mono);
+  font: 700 11px/1 var(--mono);
   font-style: normal;
   color: var(--puti);
   text-shadow:
@@ -1983,7 +1985,7 @@ body.insp-open:not(.mm-off) #insp {
 }
 .mtxt .gmini em {
   font-style: normal;
-  font-size: 10.5px;
+  font-size: 11px;
   color: var(--mark);
   white-space: nowrap;
   overflow: hidden;
@@ -2005,7 +2007,7 @@ body.insp-open:not(.mm-off) #insp {
   background: #62946c;
 }
 .mtxt .gmini b {
-  font: 700 10px var(--mono);
+  font: 700 11px var(--mono);
   color: var(--muted);
   font-weight: 700;
   grid-column: 3;
@@ -2060,7 +2062,7 @@ body.insp-open:not(.mm-off) #insp {
 #chron .cn-eyebrow,
 #chron .cn-date {
   grid-column: 1;
-  font-size: 10.5px;
+  font-size: 11px;
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: #5b534a;
@@ -2273,7 +2275,7 @@ body.insp-open:not(.mm-off) #insp {
 }
 .pkcard .pk-left {
   color: var(--muted);
-  font: 700 10.5px var(--mono);
+  font: 700 11px var(--mono);
 }
 /* ---- ties (inspector) ---- */
 .ties {
@@ -2332,6 +2334,24 @@ body.insp-open:not(.mm-off) #insp {
   overflow: hidden;
   text-overflow: ellipsis;
 }
+@media (min-width: 1280px) and (min-height: 620.01px) {
+  /* room for "Setyembre 30 · Miyerkules · Araw 365" */
+  .hud-date {
+    width: 316px;
+  }
+  .hud-date > div {
+    width: 198px;
+  }
+  #hud {
+    gap: 7px;
+  }
+  .seg {
+    flex: none;
+  }
+  .meter .mbar {
+    width: 30px;
+  }
+}
 .wx {
   width: 78px;
   min-width: 78px;
@@ -2362,6 +2382,7 @@ body.insp-open:not(.mm-off) #insp {
   }
 }
 .etoast.more {
+  min-height: 40px;
   cursor: pointer;
   justify-content: center;
   font-weight: 700;
@@ -2466,7 +2487,7 @@ body.insp-open:not(.mm-off) #insp {
 }
 .kr small {
   grid-column: 1/-1;
-  font-size: 10.5px;
+  font-size: 11px;
   color: var(--faint);
 }
 .kr-hom {
@@ -2483,7 +2504,7 @@ body.insp-open:not(.mm-off) #insp {
   letter-spacing: 0.05em;
 }
 .sub.small {
-  font-size: 10.5px;
+  font-size: 11px;
 }
 .kt {
   font-style: normal;
@@ -2594,7 +2615,7 @@ body.insp-open:not(.mm-off) #insp {
   justify-content: space-between;
   margin-top: 4px;
   font-family: var(--mono);
-  font-size: 10.5px;
+  font-size: 11px;
   color: var(--faint);
 }
 .evl-days {
@@ -2696,7 +2717,7 @@ body.insp-open:not(.mm-off) #insp {
 }
 .pc-tl time {
   font-family: var(--mono);
-  font-size: 10.5px;
+  font-size: 11px;
   color: var(--faint);
   padding-top: 2px;
   white-space: nowrap;
@@ -2931,7 +2952,7 @@ body.pk-guard .pkcard .pkopt {
   border-radius: 99px;
   background: var(--panel2);
   color: var(--mark);
-  font: 700 10.5px var(--mono);
+  font: 700 11px var(--mono);
   cursor: pointer;
   vertical-align: middle;
 }
@@ -3001,7 +3022,7 @@ body.pk-guard .pkcard .pkopt {
 }
 #whybox time {
   display: block;
-  font: 700 10.5px var(--mono);
+  font: 700 11px var(--mono);
   color: var(--faint);
 }
 #whybox .jump {
@@ -3578,7 +3599,9 @@ body button.gl:focus-visible {
   }
   /* HUD: menu, date, speed, skip, Grace + Trust, news, key stats */
   #hud {
-    gap: 4px;
+    gap: 2px;
+    padding-left: max(4px, var(--sal));
+    padding-right: max(4px, var(--sar));
   }
   #hud .ibtn {
     width: 40px;
@@ -3625,7 +3648,8 @@ body button.gl:focus-visible {
     gap: 4px;
   }
   .hud-date > div {
-    width: 64px;
+    width: auto;
+    min-width: 64px;
   }
   .hud-date .dn,
   .hud-date #dayLbl {
@@ -3647,21 +3671,25 @@ body button.gl:focus-visible {
   }
   .seg {
     height: 40px;
+    border: 0;
+    outline: 2px solid var(--ol);
+    outline-offset: -2px;
   }
   .seg button {
     min-height: 0;
-    height: 36px;
+    height: 40px;
     min-width: 34px;
-    padding: 0 6px;
+    padding: 0 4px;
     font-size: 12.5px;
   }
   .meters {
     gap: 3px;
   }
   .meter {
-    height: 36px;
-    padding: 0 7px;
+    height: 40px;
+    padding: 0 3px;
     gap: 3px;
+    border-width: 1px;
     cursor: pointer;
   }
   .meter .ml,
@@ -3679,9 +3707,12 @@ body button.gl:focus-visible {
     display: flex;
   }
   .pill {
-    height: 36px;
-    padding: 0 5px;
+    height: 40px;
+    min-width: 36px;
+    justify-content: center;
+    padding: 0 2px;
     gap: 2px;
+    border-width: 1px;
     border-color: transparent;
     background: transparent;
   }
@@ -3735,7 +3766,7 @@ body button.gl:focus-visible {
     font-size: 17px;
   }
   .cat .cn {
-    font-size: 10.5px;
+    font-size: 11px;
   }
   .cat kbd,
   .pw kbd {
@@ -3755,7 +3786,7 @@ body button.gl:focus-visible {
     font-size: 19px;
   }
   .pw .pn {
-    font-size: 10.5px;
+    font-size: 11px;
   }
   #armed {
     max-width: calc(100vw - 24px - 2 * max(var(--sal), var(--sar)));
@@ -3805,7 +3836,7 @@ body button.gl:focus-visible {
   }
   .tabs.logcats button,
   .logtier button {
-    min-height: 36px;
+    min-height: 40px;
   }
   .mrow {
     min-height: 44px;
@@ -3823,7 +3854,7 @@ body button.gl:focus-visible {
     left: var(--dr-l);
     top: var(--top);
     width: var(--insp-w);
-    max-height: calc(100dvh - var(--hud-h) - var(--sat) - 8px - 78px - var(--sab));
+    max-height: calc((100dvh - 78px - var(--sab)) / var(--zm, 1) - var(--top));
   }
   body.drawer-open #insp {
     display: none;
@@ -3899,7 +3930,7 @@ body button.gl:focus-visible {
     top: var(--top);
     bottom: auto;
     width: var(--pk-w);
-    max-height: calc(100dvh - var(--hud-h) - var(--sat) - 8px - 56px - var(--sab));
+    max-height: calc((100dvh - 56px - var(--sab)) / var(--zm, 1) - var(--top));
     padding: 0 4px 4px 0;
     margin-right: -4px;
     overflow-x: hidden;
@@ -3923,14 +3954,17 @@ body button.gl:focus-visible {
     padding: 6px 6px 6px 10px;
   }
   .pkcard .pkopt {
-    min-height: 44px;
+    min-height: 40px;
   }
   .pkcard .pk-n {
     display: none;
   }
   .pkcard {
     gap: 4px;
-    padding: 6px 8px;
+    padding: 5px 8px;
+  }
+  .pkcard .pk-opts {
+    gap: 4px;
   }
   .pkcard .whybtn {
     min-height: 26px;
@@ -4096,7 +4130,7 @@ body button.gl:focus-visible {
     grid-column: 1;
     grid-row: 2;
     margin-top: 12px;
-    font-size: 10.5px;
+    font-size: 11px;
   }
   .ts-title {
     font-size: clamp(32px, 6.5vw, 46px);
@@ -4193,14 +4227,14 @@ body button.gl:focus-visible {
     display: none;
   }
   .seg button {
-    min-width: 32px;
-    padding: 0 4px;
+    min-width: 34px;
+    padding: 0 3px;
   }
   .meter {
-    padding: 0 5px;
+    padding: 0 3px;
   }
   .pill {
-    padding: 0 3px;
+    padding: 0 2px;
     gap: 1px;
   }
   #hud {
@@ -4231,6 +4265,10 @@ body button.gl:focus-visible {
     padding-bottom: 8px;
     border-right: 2px solid var(--ol);
     overscroll-behavior: contain;
+    position: relative; /* the close button sits in this column, not over the tabs */
+  }
+  #insp .ih {
+    padding-right: 40px;
   }
   .itabs {
     grid-column: 2;
@@ -4258,9 +4296,12 @@ body button.gl:focus-visible {
     z-index: 3;
   }
   .itabs {
-    padding-right: 48px;
+    padding-right: 16px;
     overflow-x: auto;
     scrollbar-width: none;
+    /* fade the right edge: more tabs are a swipe away */
+    -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 18px), transparent);
+    mask-image: linear-gradient(90deg, #000 calc(100% - 18px), transparent);
   }
   .itabs button {
     flex: none;
@@ -4321,7 +4362,7 @@ body button.gl:focus-visible {
   .logcats button {
     flex: none;
     white-space: nowrap;
-    min-height: 34px;
+    min-height: 40px;
     padding: 4px 11px;
     font-size: 12px;
   }
@@ -4463,7 +4504,7 @@ body button.gl:focus-visible {
 }
 #chron .pk-tag {
   font-family: var(--display);
-  font-size: 10.5px;
+  font-size: 11px;
   letter-spacing: 0.04em;
   text-transform: uppercase;
   border: 1.5px solid #6b5f4c;
@@ -4502,7 +4543,7 @@ body button.gl:focus-visible {
 .ltrail .lname {
   font-style: normal;
   color: var(--faint);
-  font-size: 10.5px;
+  font-size: 11px;
   text-transform: uppercase;
   letter-spacing: 0.04em;
   margin-right: 2px;
@@ -4583,7 +4624,7 @@ body button.gl:focus-visible {
     gap: 3px;
   }
   .ltrail {
-    font-size: 10.5px;
+    font-size: 11px;
   }
   .ltrail .rung {
     padding: 1px 5px;
@@ -5046,6 +5087,7 @@ body button.gl:focus-visible {
 
 /* phones: a request card hidden below the fold gets a fade and a "more" chip */
 #toasts.more {
+  padding-bottom: 34px; /* the last option can be scrolled up clear of the "more" chip */
   -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 34px), transparent);
   mask-image: linear-gradient(to bottom, #000 calc(100% - 34px), transparent);
 }
@@ -5054,7 +5096,8 @@ body button.gl:focus-visible {
   z-index: 26;
   transform: translateX(-50%);
   padding: 4px 12px;
-  min-height: 28px;
+  min-height: 40px;
+  margin-top: -10px; /* it grew to a 40px target: keep its look where it was */
   border-radius: 999px;
   background: var(--accent);
   color: var(--tinta);
@@ -5227,11 +5270,17 @@ body button.gl:focus-visible {
 }
 
 /* ---- 0.22: text size (Settings), chapter aims, year-review upsell, compact phone panels ---- */
+html.ts-l {
+  --zm: 1.15; /* the zoom below: max-heights are divided by it so a zoomed card still fits its room */
+}
+html.ts-xl {
+  --zm: 1.3;
+}
 html.ts-l :is(#insp, #toasts, #chron, #modalBox, .drawer, #obTip, #toast, #tray) {
-  zoom: 1.15;
+  zoom: var(--zm);
 }
 html.ts-xl :is(#insp, #toasts, #chron, #modalBox, .drawer, #obTip, #toast, #tray) {
-  zoom: 1.3;
+  zoom: var(--zm);
 }
 .ch-aims {
   list-style: none;
@@ -5286,10 +5335,13 @@ html.ts-xl :is(#insp, #toasts, #chron, #modalBox, .drawer, #obTip, #toast, #tray
     white-space: normal;
   }
   .iact button {
-    min-height: 36px;
+    min-height: 40px;
   }
-  html.ts-xl :is(#insp, #toasts) {
-    zoom: 1.15;
+  html.ts-xl {
+    --zm: 1.15; /* the inspector and cards are zoomed less on a phone; the rest keep the full size */
+  }
+  html.ts-xl :is(#chron, #modalBox, .drawer, #obTip, #toast, #tray) {
+    zoom: 1.3;
   }
 }
 
@@ -5643,7 +5695,7 @@ body.og-no-whisper #whBtn {
   background: var(--accent);
   color: #111;
   border: 2px solid var(--ol);
-  font: 700 10px/13px var(--mono);
+  font: 700 11px/13px var(--mono);
   font-style: normal;
   text-align: center;
   padding: 0 3px;
@@ -5685,8 +5737,8 @@ body.og-no-whisper #whBtn {
   border: 0;
   background: transparent;
   color: var(--ink);
-  min-width: 32px;
-  min-height: 32px;
+  min-width: 40px;
+  min-height: 40px;
   font-size: 14px;
 }
 #wmenu .wm-row {
@@ -5701,7 +5753,7 @@ body.og-no-whisper #whBtn {
   align-items: center;
   gap: 8px;
   text-align: left;
-  min-height: 38px;
+  min-height: 40px;
   padding: 4px 8px;
   border: 2px solid var(--ol);
   border-radius: 4px;
@@ -5759,4 +5811,66 @@ body.wh-picking #cv {
 }
 .signs.chance .sub {
   margin: 4px 0;
+}
+
+/* ---- touch: every tap target is at least 40px (a pseudo-element grows small inline ones without moving the layout) ---- */
+@media (pointer: coarse), (max-height: 620px), (max-width: 760px) {
+  .itabs button,
+  #insp .itabs button {
+    min-height: 40px;
+  }
+  .tlink,
+  .gl,
+  .whybtn {
+    position: relative;
+  }
+  .tlink::after,
+  .gl::after,
+  .whybtn::after {
+    content: '';
+    position: absolute;
+    inset: -7px -3px;
+  }
+  .whybtn {
+    min-height: 26px;
+  }
+  .pchip {
+    min-height: 40px;
+  }
+  .gbless,
+  .chips button,
+  #resSearch {
+    min-height: 40px;
+  }
+  .ibody summary,
+  #insp summary {
+    min-height: 40px;
+    display: flex;
+    align-items: center;
+  }
+  .ob-sw {
+    align-items: center;
+    min-height: 40px;
+  }
+  .ob-sw input {
+    width: 24px;
+    height: 24px;
+    margin-top: 0;
+  }
+  #whN {
+    font-size: 11px;
+  }
+  /* small print stays readable: nothing under 11px */
+  #insp small,
+  .drawer small,
+  .modal small {
+    font-size: max(11px, 0.83em);
+  }
+}
+
+/* a memorial card on a phone covers most of the screen: the request cards peeking out beside it are hidden while it is open (ui.js sets memo-open) */
+@media (max-height: 620px), (max-width: 760px) {
+  body.memo-open #toasts {
+    visibility: hidden;
+  }
 }

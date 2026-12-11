@@ -244,6 +244,12 @@ button.primary {
   background: none;
   border-color: transparent;
 }
+/* weather and pause marks are colour emoji: they ignore text colour, so they sit on a paper tile to stay readable (4.5:1) */
+#hud .chip.wxi {
+  background: var(--papel);
+  color: var(--tinta);
+  border-radius: 4px;
+}
 #chron {
   background: #d7d0c3;
 }
@@ -375,7 +381,7 @@ button.primary {
 .pw.short .pc {
   color: var(--puti);
   top: 0;
-  font-size: 10.5px;
+  font-size: 11px;
 }
 .pw kbd {
   top: -1px;
