@@ -2,7 +2,7 @@
 
 > *Every life has a name.*
 
-Buhay Maralita is a quiet god game about an urban poor community in Metro Manila. You don't build houses or give orders. You watch real-feeling families eat, work, borrow, fall sick and hope, and now and then you reach in.
+Buhay Maralita is a quiet god game about an urban poor community in Metro Manila. You don't give orders, but you can help a family with no home build a shack: open their panel, press 🛖 Build a shack, and tap an empty lot. You watch real-feeling families eat, work, borrow, fall sick and hope, and now and then you reach in.
 
 **The core question of the game:** your power is small, and the need is endless. Who do you help, and what does that help actually change?
 
@@ -48,20 +48,20 @@ From the title screen, press **Start** (or **New community** if you already have
 
 The preview under the choices tells you how many families and people you'll get, their main livelihoods and their main risks.
 
-The first time you start, a short **content note** appears. The game is made for adults (18+). It depicts poverty, hunger, illness, the deaths of adults and children, drug use, police killings, crime, sex work by adult women, and violence, including sexual violence, which is never described. None of it is shown in graphic detail. The residents are fictional; their conditions are drawn from research.
+The first time you start, a short **content note** appears. The game is made for adults (18+). It depicts poverty, hunger, illness, the deaths of adults and children, drug use, police killings, crime, sex work by adult women, implied intimacy between adults, peeping at a neighbour's home (never shown), and violence, including sexual violence, which is never described. None of it is shown in graphic detail. The residents are fictional; their conditions are drawn from research.
 
 **First game:** iskwater, 1 purok. Learn the rhythm before going bigger.
 
 **Starting from nothing.** A young couple arrives from the province because a townmate in the next barangay told them about empty land here. Each game picks why they left (a typhoon, a debt at home, or her mother's medicine) and what she wants (a stall of her own, or to send money home). Nobody else lives there yet. It opens with its own short clip (the empty land, the bus, the townmate, the bridge), then a three-step guide the first time: tap one of the couple, give them 🍚 Rice, and what the evening stop is. The story moves in four parts, and the game opens up as it goes:
 
 1. **Arrival.** The couple sleep under the bridge and do odd jobs. You have only 🍚 Rice, 💵 ₱500 and 🧰 Give a job. Each morning from day 2 (in parts 1 and 2), a small card asks what the couple do: take the 3 AM palengke job, pay the tanod or move on, buy a tarp before the rain, ask home for money, later buy cheap yero or borrow at 5-6. It is their choice, so it costs no Grace, and some choices move the story (a steady job brings the spot sooner).
-2. **A spot.** After about five days (sooner if one of them finds steady work), their townmate finds them a spot. Their goals start now: hers is the spot, his is steady work. They save about ₱1,000 for the "rights" (paid to the man who says the land is his; he has a name, and comes back) and for tarp and scrap wood. 🙏 Bless adds ₱250 to the savings, and 🔨 Fix the house builds the shack at once. If the money isn't there in three weeks, they borrow it at 5-6.
-3. **Neighbours.** The townmate visits the new shack with rice. Then families settle the empty lots, one every two to five days, and each comes through someone already here: his brother or sister first, then a family that bought a lot from the land claimer, then cousins, co-workers, townmates who lost their homes to a typhoon, and renters. The Residents list says who brought them ("Ricky's cousin", "bought from Mang Tony"). The first three come with a choice: 🍚 welcome them (✨3), or let them find their way. What the street needs opens when the story needs it:
+2. **A spot.** After two days (sooner if one of them finds steady work), their townmate finds them a spot. Their goals start now: hers is the spot, his is steady work. They save about ₱1,000 for the "rights" (paid to the man who says the land is his; he has a name, and comes back) and for tarp and scrap wood. 🙏 Bless adds ₱250 to the savings, 🔨 Fix the house builds the shack at once, and 🛖 Build a shack (a button on the couple's panel) lets you pick the lot: they pay what they can and Grace covers the rest. If the money isn't there in a week, they borrow it at 5-6.
+3. **Neighbours.** The townmate visits the new shack with rice. Then families settle the empty lots, one every one to three days, and each comes through someone already here: his brother or sister first, then a family that bought a lot from the land claimer, then cousins, co-workers, townmates who lost their homes to a typhoon, and renters. The Residents list says who brought them ("Ricky's cousin", "bought from Mang Tony"). The first three come with a choice: 🍚 welcome them (✨3), or let them find their way. What the street needs opens when the story needs it:
    - **The first neighbours:** Trust and the counts at the top (Trust doesn't move before it is shown, and helping the same family again isn't favouritism while there are fewer than 3 families).
    - **The first fever** (a newcomer's child): 💊 Medicine and the other care powers, and requests from every family. Nobody asks you for anything before this.
    - **Work through a neighbour:** he gets steady work through someone here (or a co-worker of his moves in). 💰 ₱5,000, the Livelihood kit and 📊 Data open.
    - **The claimer wants more** (about the fifth family): a monthly fee from every family, or a demolition crew. Pay this month for the street (✨10), or let them face him together: they pool up to ₱300 each and stand at his door. The morning paper and the whole-street powers open.
-4. **A barangay.** At about 10 families (or day 60), the families name their street, and a short clip shows how it grew, family by family. Then every power and panel is open and the game plays as usual. The couple stay pinned 📌, and the first year's aims start counting from this day.
+4. **A barangay.** At about 10 families (or day 40), the families name their street, and a short clip shows how it grew, family by family. Then every power and panel is open and the game plays as usual. The couple stay pinned 📌, and the first year's aims start counting from this day.
 
 At 8 PM the clock stops on **How the day went**: the couple's money, who worked and ate, their newest diary line, and three danger meters (hunger, debt, home). In parts 1 and 2 it stops every evening; in part 3 only on a day with news (a new family, a story beat, or a meter getting worse). Untick **Stop the clock every evening** on that card to turn it off. When the story ends it turns off; **Settings → Stop every evening** turns it on in any game, for the family you follow (or your first pinned one). While the story runs, **Next day** sleeps through the night to 6 AM. The 20× and 60× speeds open only at part 4. When you are short of Grace, the power's tip and the message say how many hours until you have enough. No typhoon, fire, outbreak or hard season comes before the shack is up. Starting from nothing always uses 1 purok and can't be combined with your own family; the relocation site always starts full.
 
@@ -112,7 +112,7 @@ Pick a locked choice, or tap **Full game** on the title screen, to see the offer
 Grace is what you spend on powers and on answering requests.
 
 - **Starting amount:** ✨28.
-- **Maximum:** ✨40. Grace above the cap is wasted, so don't hoard.
+- **Maximum:** ✨45. Grace above the cap is wasted, so don't hoard.
 - **Regeneration:** a little every in-game hour. The rate depends almost entirely on **Trust**:
 
 | Trust | Grace per week (about), Easy | Normal | Hard |
@@ -141,7 +141,11 @@ Trust is how much the community believes in you. It starts at **50** and slowly 
 - you cause harm (sandbox only): a flood you made costs −8.
 
 **At Trust 35 or below,** the community goes **quiet**: fewer people ask you for anything.
-**At Trust 65 or above,** blessing a goal costs ✨2 less.
+**At Trust 65 or above,** blessing a goal costs ✨1 less.
+
+**One price rule.** Every price follows from what the help is worth: about ₱300 of help per ✨ (a little less per peso when it is aimed at one family). A blessing costs a quarter of what is left of the goal plus a small extra for the patience and heart it gives, and **never more than doing the same thing directly**: blessing a roof goal is cheaper than 🔨 fixing the roof. When a power would answer someone's goal outright (Fix the house on a roof goal, a Livelihood kit on a cart or stall goal, Give a job on a work goal), the confirm box shows both: "Bless the goal: a quarter of the way, ✨3" next to "Do it now: the goal is done, ✨8". Doing it now completes the goal and gives the family back the money they had saved for it.
+
+**One free small ayuda a day.** Rice, ₱500 or medicine is free once a day for the whole barangay; after that it costs Grace as usual. A family gets at most one every 5 days: a second gift inside that window costs Grace and ✨ Trust. Grace also comes back (+1) when something you paid for lands (a meal that was not missed, a hulog that was paid), once per cast, and thank-yous from requests count with it toward the +3 a day cap on Grace from results.
 
 > **The loop:** help well, then Trust rises, then Grace comes back faster, then you can help more. Neglect runs the same loop downward.
 
@@ -190,6 +194,7 @@ Each card shows:
 
 Powers act without being asked. There are two ways to use one:
 - **From the bar:** open a tray from the bottom bar, pick a power, then click a house or person on the map. **Time stops while you aim**, so nobody walks out from under your cursor; it starts again when you cast or cancel. Global powers fire straight away.
+- **On the ground:** some powers (🩺 Medical mission, 🧹 Clean-up, 🧱 Sandbag the estero) go where you point. Pick one and any spot of the map can be aimed at: a green ✓ and a circle show how far it reaches, a red ✕ means it cannot go there. On a phone, tap the spot; the circle stays up behind the confirm box. The confirm box lets you choose **Small** (4 tiles) or **Wide** (7 tiles), which costs more.
 - **From a person (easier on a phone):** tap a person or house, then **⚡ Power** in their panel. It lists every power that fits them right now; Medicine only shows for someone who is sick, Scholarship only for a child, and so on.
 
 Every power in normal play **helps**. Harmful powers (rain, flood, making people sick) exist only in sandbox mode; see [section 12](#12-settings-worth-knowing).
@@ -197,49 +202,76 @@ Every power in normal play **helps**. Harmful powers (rain, flood, making people
 ### Aid (Q)
 | Power | Cost | Effect |
 |---|---|---|
-| 🍚 Rice | ✨3 | +5 kg of rice for one family |
-| 💵 ₱500 | ✨5 | ₱500 for one family |
-| 💰 ₱5,000 | ✨14 | ₱5,000 for one family |
-| 🧺 Rice for all | ✨18 | +5 kg of rice for every family |
+| 🍚 Ayuda | free once a day, then ✨2 (rice), ✨2 (₱500), ✨14 (₱5,000) | One entry with choices: **what** (rice, ₱500 or ₱5,000) and **who receives it**. A gambler loses a share of cash at cards, a drinker spends some, a generous person passes some on to a neighbour (and the neighbours notice), a thrifty one saves a share |
+| 🧺 Relief at the court | ✨18 | Choose the hour (in an hour, 8 AM, noon or 4 PM). The queue forms two hours before: people who are free go to the court and every family in the queue gets 5 kg of rice. People at work miss it, and some neighbours with a tie to a family that got it grow envious |
 | 🎁 Cash for all | ✨24 | ₱500 for every family |
-| 🙏 Bless a goal | ✨4+ | +25% on one person's goal, with real help and more patience |
+| 🙏 Bless a goal | ✨2–6 | +25% on one person's goal, with real help and more patience |
 
 ### Weather (E)
 | Power | Cost | Effect |
 |---|---|---|
 | ⛅ Stop rain | ✨3 | The rain stops (+0.5 Trust) |
 | 🚰 End flood | ✨7 | The water goes down (+2 Trust) |
+| 🧱 Sandbag the estero | ✨4 small, ✨8 wide | Only while a flood is forecast. A flood or typhoon is now announced a day or two ahead (a line in the News and a 🌀 at the top). Aim at the ground by the water: neighbours stack sandbags and move belongings up, and the houses inside the circle lose much less (a third of the damage, and they keep their rice) |
 
 ### Health (G)
 | Power | Cost | Effect |
 |---|---|---|
-| 💊 Medicine | ✨4 | Treats everything one sick person has. TB starts its 6-month DOTS course |
+| 💊 Medicine | ✨4 (one free ayuda a day) | Treats everything one sick person has. TB starts its 6-month DOTS course |
 | 🏥 Hospital care | ✨10 | A paid hospital stay for someone seriously ill: no bill, and no 5-6 loan to cover it |
-| 🩺 Medical mission | ✨16 | Doctors visit for a day: every sick person is treated and the children are dewormed (+2 Trust) |
-| 🧹 Clean-up drive | ✨8 | The estero and canals are cleared: 40% fewer diarrhea and dengue cases for 30 days (+1 Trust) |
+| 🩺 Medical mission | ✨8 small, ✨16 wide | Put up a tent where you choose, open 8 AM to 4 PM (tomorrow if it is past 2 PM). People near it walk there, the sick first: the sick are treated and the children dewormed. People at work do not come |
+| 🧹 Clean-up drive | ✨4 small, ✨8 wide | Aim at a stretch of the estero. The trash shrinks (the News says how many kilos), the water is drawn clean on the map for 30 days, and the families near it have 40% fewer diarrhea and dengue cases. In the first two days neighbours volunteer on the bank, and two volunteers become friends |
 
 > **Tip:** click a **house** with Medicine or Hospital care and it picks the sickest person inside.
 
 ### Community (I)
 | Power | Cost | Effect |
 |---|---|---|
-| 🔨 Fix the house | ✨8 | New roof and repairs: no more leaks, so fewer coughs and colds in the rainy season. Gives a homeless family a room |
+| 🔨 Fix the house | ✨3 tarp, ✨8 yero, ✨16 concrete block | Choose the material. Tarp patches the house; yero is a new roof and repairs (no more leaks, so fewer coughs and colds); block builds concrete walls. For a homeless family it is the shack: tap an empty lot, and the better the material the more it costs. The 🛖 button on their panel is a shortcut into this |
+| 🛖 Build a shack | the family's money, then about ✨1 per ₱350 it is short | A button on a homeless family's panel (they sleep under the bridge, which is labelled on the map). Tap an empty lot; the shack goes up in about a day and the family moves in. Free of Grace in sandbox mode |
 | 🎒 Scholarship | ✨6 | A child aged 5–17 stays in school until 18 and can't drop out to work. Brings a dropout back, plus ₱1,000 for supplies |
-| 🎉 Hold a fiesta | ✨5 | A party on the court tonight (or tomorrow, if it's past 4 PM). Everyone is a little less stressed (+1 Trust) |
+| 🎉 Hold a fiesta | ✨5 | Click the **host** family. A party on the court tonight (or tomorrow, if it's past 4 PM). The host pays up to 30% of its money (₱1,500 at most) and gains standing; at the end the guests make friends, and some go to work tired the next day (+1 Trust) |
 
 ### Economy (T)
 | Power | Cost | Effect |
 |---|---|---|
-| 🏗 Public works (TUPAD) | ✨28 | Like DOLE's TUPAD emergency jobs: one adult from each household in informal or no work gets 10 days of community work at the full minimum wage (₱755 a day in NCR), then goes back to their old work (+2 Trust) |
-| 🧰 Give a job | ✨6 | A steady trade for one adult: construction, kargador, padyak, vendor, labandera or kalakal |
-| 🛒 Livelihood kit | ✨10 | ₱3,000 in seed capital. An adult with no steady work also gets a fishball cart (like DSWD's Sustainable Livelihood Program) |
+| 🏗 Public works (TUPAD) | ✨28 | Like DOLE's TUPAD emergency jobs: one adult from each household in informal or no work gets 10 days of community work at the full minimum wage (₱755 a day in NCR), then goes back to their old work (+2 Trust). **Choose what the crew builds**: 🚰 drainage (floods do about 40% less damage), 💡 a lit path (half the assaults, brawls and thefts) or 🧒 a daycare (parents of children under 6 go to work more often). You see the site go up beside the court with a progress bar, and the finished work stays. Each can be built once. In From nothing it opens in Act 3 |
+| 🧰 Give a job | ✨6 | Choose the trade (construction, kargador, padyak, vendor, labandera or kalakal). A 🪧 **hiring sign** goes up at that trade's work site for 5 days. The person you cast it on hears of it and goes by themselves after 2 days, or you can whisper **Apply for the vacancy** to anyone (it only shows while a sign is up; they listen or not like any whisper). If nobody comes, the sign comes down |
+| 🛒 Livelihood kit | ✨6 laundry, ✨7 ukay stall, ✨10 fishball cart, ✨14 sari-sari store | Choose the business (like DSWD's Sustainable Livelihood Program): each has its own seed money, income and risk. A cart, ukay stall or sari-sari store shows on the map; a sari-sari store earns the most but can fail when neighbours cannot pay their lista |
 | 📋 Enrol in 4Ps | ✨12 | The family joins 4Ps: a cash grant every two months while the children stay in school |
-| 🤝 Pay off the 5-6 | ✨12 | Clears the family's 5-6 loan, and the collector stays away for 30 days |
+| 🤝 Pay off the 5-6 | the loan ÷ about ₱350 | Choose **pay in full** (the collector stays away for 30 days) or **negotiate half** (half the price, but the collector remembers: a neighbour-lender falls out with the family, an outside collector comes down harder for 45 days) |
 
 ### Lotto (Y)
 | Power | Cost | Effect |
 |---|---|---|
-| ⭐ Lottery win | ✨38 | One household wins the PCSO Lotto: ₱100,000. The whole barangay knows, so envy and Trust both take a hit (−15 Trust) |
+| ⭐ Lottery win | ✨30 | One household wins the PCSO Lotto: ₱100,000. The whole barangay knows, so envy and Trust both take a hit (−15 Trust) |
+
+### Whispers 💬 (B): steer one person's day
+
+Powers change conditions: rice, money, roofs. **Whispers** steer a person. Tap someone, then **💬 Whisper** in their panel (or the ⚡ list, or press **B**; on a computer you can also **right-click** the map with someone selected). They are free: no Grace. But a resident can say no.
+
+| Whisper | What it does |
+|---|---|
+| 📍 Go here | Pick a place, a house, the bridge or a person; they walk there, then go back to their day |
+| 💼 Look for work / Go to work | They work today even if they had decided not to. Working sick or worn out costs stress and may make them ill |
+| 🎒 Go to school | A child off to school this morning (they need money for baon) |
+| 🏠 Go home | Back to the family for a couple of hours |
+| 😴 Rest today | No work today (the day's pay is lost); meals and sleep still happen |
+| 🤝 Ask a neighbour for help | They visit a neighbour. A few pesos may come, out of the neighbour's pocket |
+| 🪧 Apply for the vacancy | Only while a 🧰 Give a job sign is up: they walk to the sign and take the job (they must reach it within 6 hours) |
+| 🚭 Stay away from bisyo | No drink or gambling today. It only postpones it: tomorrow the habit is back |
+| 🎲 Risky raket | Only for a family with nothing left: an illegal job (jueteng collector, pickpocket, shabu runner). About 1 in 4 ends in injury or arrest |
+| 🌙 Find other work | For a woman doing night work. Low odds while her children are hungry |
+
+Children get a short list (go, school, home, rest). Sandbox, on Harm, adds "Take the night work" for a desperate adult woman, with a warning first.
+
+**Will they listen?** Every option shows a **%**: green 70+, amber 40–69, red under 40. Tap or hover it for the top two reasons. It starts at 50 and moves with how well the whisper fits what they need (work when the rice is gone, rest when they are worn out), how tired, hungry, stressed or low they are, their traits, how well they know your voice (**rapport**: +1 each time they listen, up to 10), and −15 for each day in a row you ask the same thing. **Trust does not change it.** In sandbox they always listen.
+
+**Budget:** 3 **bulong points** a day (2 in the first two parts of From nothing), back at dawn, not carried over, and one whisper per person per day. The 💬 chip in the top bar shows what is left. A whisper they obey gives +1 rapport and a little Trust (at most +1 a day). It **never gives Grace.**
+
+### ❗ Chances
+
+Once or twice a day (once a day in the early parts of From nothing) a **❗** appears on a person, a house or a place: the karinderya needs a helper, a child is skipping school, two neighbours are quarrelling, a cheap door is for sale. Answer it with a whisper they obey, within 6 in-game hours, and you earn **✨2–4 Grace**: this is how you earn Grace by playing, not just waiting. Fast-forward drops back to 1× when a new one appears. Grace from results is capped at +3 a day, and from chances at +6.
 
 **Things to know:**
 - **Unasked help to the same family** within 14 days counts as favouritism and costs Trust. Answering their *requests* never does.
@@ -247,6 +279,14 @@ Every power in normal play **helps**. Harmful powers (rain, flood, making people
 - **Envy is real.** Big help to one family can make neighbours jealous: gossip, refusals, rifts. You'll see it in the News and in requests to make peace.
 
 ---
+
+### Night life
+
+Some nights a couple at home has a quiet night together: the window glows soft pink for an hour. It eases stress and helps them stay together; sometimes a baby is on the way. Nothing is shown beyond the glow.
+
+Now and then someone is seen peeping at a neighbour's house at night. Only households of adults can be watched. They may be caught, confronted, or not seen at all, and the family feels it. It is counted in **Krimen**. Whisper someone caught to **Leave them alone**. **🔦 Tanod patrol** (Community tray) cuts peeping and theft for ten days; in Sandbox, its Harm twin is **A peeper about**.
+
+Some women work nights in the city. You will see a quiet line when she leaves, a 🌙 badge in her panel and a red lamp at the jeepney stop after dark. The money feeds the family, and the secret can come out, once. Ways out: whisper **Find other work**, a Livelihood kit or Give a job, or the request **Help her quit**. Whisper a family member who knows to **Keep her secret** or **Support her**. Everyone involved is an adult.
 
 ## 6. Goals: what residents are working toward
 
@@ -272,7 +312,7 @@ Adults and teens have personal goals, shown as 🎯 in their panel and in the re
 - **Effects:** success changes things. A cart earns its vendor about ₱35 more a day, and a fixed roof stops the rain getting in.
 
 **Your part:**
-- **🙏 Bless a goal** (✨4, ✨2 less at high Trust) gives a real boost and more time.
+- **🙏 Bless a goal** (✨2–6, ✨1 less at high Trust) gives a real boost and more time.
 - A **stalled goal** may come to you as a request: a small nudge (✨2) or a bless.
 - Goals you helped are credited **"Because of you"** in the paper when they succeed.
 
@@ -290,7 +330,7 @@ Some goals are the first rung of a ladder. After a success there's a **70% chanc
 - **Rebuild** after a disaster leads into the House ladder.
 - **A failed goal never knocks anyone down a rung.** The one exception: a sari-sari store can **close** if too many neighbours don't pay their lista or the family eats the stock in a hungry week. The owner goes back to the cart.
 - **The emergency fund** pays out on its own when rent or the 5-6 payment is due and there's no cash, or the rice runs out, and keeps the family from borrowing at 5-6.
-- **Higher rungs cost more to bless** (✨6–19), because they're bigger steps.
+- **Higher rungs cost more to bless** (up to about ✨6), because they're bigger steps.
 
 ### A person's record
 Open a person and choose the **Record** tab:
@@ -363,7 +403,7 @@ Every family has a **class**, shown in its family panel. It follows the income c
 4. Pick **one family to follow**. Select a person and press **F** to follow them around the map.
 
 ### Days 2–3: your first powers
-5. Grace starts at ✨28. You can spend some now, because Grace above ✨40 is wasted.
+5. Grace starts at ✨28. You can spend some now, because Grace above ✨45 is wasted.
 6. Find someone with a 🎯 goal you like (a fishball cart is a good one) and **🙏 Bless** it (✨4).
 7. Find a family that's **short on food** (🍚 in the top bar shows who). Give them **🍚 Rice** (✨3).
 8. Don't help the same family again for two weeks unless they *ask*.
@@ -457,20 +497,21 @@ Menu → **Settings**:
 | Aid | 🍚 Rice (+5 kg) | 🐀 Rats in the rice (−5 kg) |
 | Aid | 💵 ₱500 | 👛 Lose ₱500 |
 | Aid | 💰 ₱5,000 | 🕳 Lose ₱5,000 |
-| Aid | 🧺 Rice for all (+5 kg each) | 🐀 Rats in everyone's rice (−5 kg each) |
+| Aid | 🧺 Relief at the court (choose the hour) | 🐀 Relief that runs out (only a quarter of the queue is served; the rest queued for nothing) |
 | Aid | 🎁 ₱500 for all | 💸 Everyone loses ₱500 |
 | Aid | 🙏 Bless a goal (+¼ of the goal, +10 days) | 🌀 Set back a goal (−¼, −10 days) |
 | Health | 💊 Medicine | 🤒 Make sick |
 | Health | 🏥 Hospital care | 🚑 Serious illness |
-| Health | 🩺 Medical mission (treats everyone) | 🦟 Outbreak |
-| Health | 🧹 Clean-up drive (30 days less disease) | 🗑 Clog the canals (30 days more) |
+| Health | 🩺 Medical mission (a tent where you aim) | 🦟 Outbreak tent (a dirty tent at the same place; visitors fall ill) |
+| Health | 🧹 Clean-up drive (a stretch of canal, 30 days less disease) | 🗑 Dump trash in a stretch of canal (30 days more) |
 | Community | 🔨 Fix the house | 💥 Storm damage |
 | Community | 🎒 Scholarship (school + ₱1,000) | 🚸 Pull out of school |
-| Community | 🎉 Fiesta (everyone happier) | 🥊 Night of brawls (everyone as much unhappier) |
+| Community | 🎉 Fiesta at a host | 🥊 Fiesta that ends in a brawl at the same host's house (people hurt, the house damaged) |
 | Weather | ⛅ Stop rain | 🌧 Rain |
 | Weather | 🚰 End flood | 🌊 Flood |
-| Economy | 🏗 Public works (one worker per household, 10 days) | 🚧 Clearing operation (one vendor, pedicab driver or scavenger per household out of work for 10 days) |
-| Economy | 🧰 Hire | 🚪 Fire from job |
+| Weather | 🧱 Sandbag the estero (forecast flood) | 🚰 Block the drains (the houses inside the circle take more of the flood, even ones the water would spare) |
+| Economy | 🏗 Public works (one worker per household, 10 days, and a project you choose) | 🚧 Clearing operation (one vendor, pedicab driver or scavenger per household out of work for 10 days, and a botched project of the kind you choose) |
+| Economy | 🧰 Give a job (a hiring sign) | 🚪 Fire from job (the job is lost, or the boss's relative gets the post or the sign) |
 | Economy | 🛒 Livelihood kit (+₱3,000 and a cart) | 🚫 Confiscate cart (−₱3,000 and the cart) |
 | Economy | 📋 Enrol in 4Ps | ✂ Drop from 4Ps |
 | Economy | 🤝 Pay off the 5-6 | 📉 5-6 loan |
@@ -491,6 +532,7 @@ Menu → **Settings**:
 | 1 – 4 | Speed: 1×, 5×, 20×, 60× |
 | Q · G · I · E · T · Y | Open Aid, Health, Community, Weather, Economy, Lotto |
 | H | Sandbox only: switch between Help and Harm powers |
+| B | Whisper to the selected person (or right-click the map with someone selected) |
 | ⇧1 – ⇧5 | Pick a power in the open tray |
 | W A S D / arrow keys | Move the camera |
 | + / − / mouse wheel | Zoom |
@@ -537,7 +579,7 @@ The English version keeps words that have no clean English equivalent. Tap any d
 ## 15. Tips and common mistakes
 
 **Do:**
-- Spend Grace before it hits ✨40, because the overflow is wasted.
+- Spend Grace before it hits ✨45, because the overflow is wasted.
 - Prefer **Full help** on crises that matter. It pays you back in Grace and Trust.
 - Answer **sick cards** whenever you can.
 - Read **Why?** on cards that surprise you. Poverty has causes, and the game records them.
