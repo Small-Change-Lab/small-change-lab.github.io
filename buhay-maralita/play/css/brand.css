@@ -432,7 +432,7 @@ button.primary {
 }
 
 /* behind the title, only the town: none of the game's own controls show through */
-body:has(.modal.is-title:not([hidden])) :is(#hud, #rail, #toolbar, #minimap, #toasts) {
+body:has(.modal.is-title:not([hidden])) :is(#hud, #rail, #toolbar, #minimap, #toasts, .drawer, #insp, #banner) {
   visibility: hidden;
 }
 /* small labels are cut square, like price tags */

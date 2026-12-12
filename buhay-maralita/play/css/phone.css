@@ -1,0 +1,189 @@
+/* phone.css — Phone first: one panel at a time, a clear map while choosing a target, and the words a mouse would show on hover (js/phone.js). Loads last. */
+
+/* what an option or a whisper does: a tooltip on a laptop, a line of text where there is no mouse */
+.od,
+#armed .ad,
+#quick .q-back {
+  display: none;
+}
+.fchip {
+  display: inline-flex;
+  gap: 4px;
+  pointer-events: auto;
+}
+#pkChip {
+  align-self: flex-end;
+  min-height: 40px;
+  padding: 0 12px;
+  border: 2px solid var(--ol);
+  border-radius: 4px;
+  background: var(--papel);
+  color: var(--ink);
+  font-weight: 700;
+  font-size: 12.5px;
+  pointer-events: auto;
+}
+#pkChip[hidden] {
+  display: none;
+}
+.aimuse {
+  display: none; /* a laptop has room for the panel and its own list */
+  flex: none;
+  min-height: 40px;
+  padding: 0 12px;
+  border: 2px solid var(--ol);
+  border-radius: 4px;
+  background: var(--accent);
+  color: var(--tinta);
+  font-weight: 700;
+  font-size: 12.5px;
+}
+.cf-for {
+  font-weight: 700;
+}
+.cf-warn {
+  color: var(--bad);
+  font-weight: 600;
+}
+
+@media (pointer: coarse), (max-height: 620px), (max-width: 760px) {
+  .pkcard .pkopt .od,
+  #wmenu .wm-opt .od {
+    display: block;
+    font-weight: 500;
+    font-size: 11.5px;
+    line-height: 1.25;
+  }
+  .pkcard .pk-opts {
+    flex-direction: column;
+  }
+  .pkcard .pkopt,
+  .pkcard .pkopt.ghost {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    justify-items: start;
+    gap: 0 8px;
+    flex: none;
+    padding: 4px 8px;
+    text-align: left;
+  }
+  .pkcard .pkopt .od {
+    grid-column: 1 / -1;
+  }
+  #wmenu {
+    width: min(400px, calc(100vw - 16px));
+  }
+}
+
+@media (max-height: 620px), (max-width: 760px) {
+  /* choosing a target: the map, the bar at the top, zoom and the minimap; nothing else */
+  body:is(.aiming, .aim-after) :is(#insp, #tray, #toolbar, #cats, #chron, #toasts, #rail, #skipMenu, #banner, .drawer),
+  /* one panel at a time: the person's panel waits under the others and comes back when they close */
+  body:is(.tray-open, .chron-open, .drawer-open, .wh-open, .follow-min) #insp {
+    visibility: hidden !important;
+  }
+  body.aiming #armed {
+    z-index: 28;
+    top: calc(var(--hud-h) + var(--sat) + 6px);
+    bottom: auto;
+    width: max-content;
+    max-width: min(620px, calc(100vw - 24px - 2 * max(var(--sal), var(--sar))));
+    padding: 3px 4px 3px 10px;
+  }
+  #armed .ak {
+    display: none;
+  }
+  #armed .ad {
+    display: block;
+    line-height: 1.25;
+  }
+  #armed .aimuse {
+    display: block;
+  }
+  #armed .ibtn.x {
+    width: 44px;
+    height: 44px;
+    flex: none;
+  }
+  .fchip .chip {
+    min-height: 40px;
+    min-width: 40px;
+  }
+  body.insp-open:not(.follow-min) .fchip {
+    display: none;
+  }
+
+  /* request cards wait behind a chip while a panel is open */
+  body.pk-tuck #toasts :is(.pkcard, .pkmore, .pkghost) {
+    display: none;
+  }
+
+  /* a grey button lets the tap through, so the box behind it can say why (phone.js) */
+  .pw:disabled,
+  .pkcard .pkopt:disabled {
+    pointer-events: none;
+  }
+
+  /* the person's panel: name and buttons first, the goal under them; the ⚡ list takes the buttons' place */
+  #inspHead {
+    display: flex;
+    flex-direction: column;
+  }
+  #inspHead > * {
+    flex: none;
+  }
+  #inspHead .iact {
+    order: 1;
+  }
+  #ihGoal {
+    order: 2;
+  }
+  #quick {
+    order: 3;
+  }
+  #insp.q-open :is(.iact, #ihGoal) {
+    display: none;
+  }
+  #quick .q-back {
+    display: flex;
+    font-weight: 700;
+  }
+
+  /* a placed power's confirm box stands beside its circle */
+  .modal.aside {
+    background: none;
+    pointer-events: none;
+    padding: calc(var(--hud-h) + var(--sat) + 6px) max(10px, var(--sar)) 8px max(10px, var(--sal));
+  }
+  .modal.aside .box {
+    pointer-events: auto;
+    width: 44vw;
+    max-height: calc(100dvh - var(--hud-h) - var(--sat) - var(--sab) - 14px);
+    padding: 12px;
+  }
+  .modal.aside-l {
+    justify-items: start;
+  }
+  .modal.aside-r {
+    justify-items: end;
+  }
+}
+@media (max-height: 420px) and (min-width: 790px) {
+  /* the name and the ✕ stay in view while the column scrolls */
+  #insp .ih {
+    position: sticky;
+    top: 0;
+    z-index: 3;
+    background: var(--papel);
+    padding-bottom: 4px;
+  }
+  .itabs,
+  #insp .itabs {
+    margin-right: 0;
+    padding-left: 4px;
+  }
+  .itabs button,
+  #insp .itabs button {
+    padding: 8px 6px;
+  }
+}
