@@ -269,7 +269,7 @@ Children get a short list (go, school, home, rest). Sandbox, on Harm, adds "Take
 
 **Will they listen?** Every option shows a **%**: green 70+, amber 40–69, red under 40. Tap or hover it for the top two reasons. It starts at 50 and moves with how well the whisper fits what they need (work when the rice is gone, rest when they are worn out), how tired, hungry, stressed or low they are, their traits, how well they know your voice (**rapport**: +1 each time they listen, up to 10), and −15 for each day in a row you ask the same thing. **Trust does not change it.** In sandbox they always listen.
 
-**Budget:** 3 **bulong points** a day (2 in the first two parts of From nothing), back at dawn, not carried over, and one whisper per person per day. The 💬 chip in the top bar shows what is left. A whisper they obey gives +1 rapport and a little Trust (at most +1 a day). It **never gives Grace.**
+**Budget:** 3 **bulong points** a day (2 in the first two parts of From nothing), **plus 1 for every 6 families**, up to 10: a full purok of 17 families gives 5, two puroks 8, four puroks 10. They come back at dawn and are not carried over. One whisper per person per day: the 💬 button turns grey when someone cannot be whispered to, and tapping it says why. The 💬 chip in the top bar shows what is left. A whisper they obey gives +1 rapport and a little Trust (at most +1 a day). It **never gives Grace.**
 
 ### ❗ Chances
 

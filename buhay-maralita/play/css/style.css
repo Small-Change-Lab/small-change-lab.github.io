@@ -935,6 +935,10 @@ button.primary {
   background: transparent;
   font-size: 15px;
 }
+:is([data-whisper], [data-lw])[aria-disabled='true'] {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
 .mact button:hover {
   background: var(--sel);
 }
