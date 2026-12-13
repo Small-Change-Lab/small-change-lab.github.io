@@ -2,7 +2,7 @@
 
 > *Every life has a name.*
 
-Buhay Maralita is a quiet god game about an urban poor community in Metro Manila. You don't give orders, but you can help a family with no home build a shack: open their panel, press 🏗 Build a shack, and tap an empty lot. You watch real-feeling families eat, work, borrow, fall sick and hope, and now and then you reach in.
+Buhay Maralita is a quiet god game about an urban poor community in Metro Manila. You don't give orders, but you can help a family with no home build a shack: open their panel, tap 🏗 Build a shack, and tap an empty lot. You watch real-feeling families eat, work, borrow, fall sick and hope, and now and then you reach in.
 
 **The core question of the game:** your power is small, and the need is endless. Who do you help, and what does that help actually change?
 
@@ -100,7 +100,7 @@ Pick a locked choice, or tap **Full game** on the title screen, to see the offer
 
 **Bottom right:** zoom (+ / −), show the whole map, and the minimap toggle.
 
-**The map:** click (or tap) a **person** to open their panel: what they're doing and thinking, their body, their day, their money and their family. Click a **house** for the household: money, debts, food budget and house condition.
+**The map:** tap a **person** to open their panel: what they're doing and thinking, their body, their day, their money and their family. Tap a **house** for the household: money, debts, food budget and house condition.
 
 > **Tip:** words with a **dotted underline** (5-6, pagpag, kariton, barangay…) are Filipino terms. Tap one to see what it means.
 
@@ -193,7 +193,7 @@ Each card shows:
 ## 5. Powers
 
 Powers act without being asked. There are two ways to use one:
-- **From the bar:** open a tray from the bottom bar, pick a power, then click a house or person on the map. **Time stops while you aim**, so nobody walks out from under your cursor; it starts again when you cast or cancel. Global powers fire straight away.
+- **From the bar:** open a tray from the bottom bar, pick a power, then tap a house or person on the map. **Time stops while you aim**, so nobody walks away from your finger; it starts again when you cast or cancel. On a phone, an **↻ Again** button then offers the same power for a few seconds. Global powers fire straight away.
 - **On the ground:** some powers (⛑️ Medical mission, 🧹 Clean-up, 🧱 Sandbag the estero) go where you point. Pick one and any spot of the map can be aimed at: a green ✓ and a circle show how far it reaches, a red ✕ means it cannot go there. On a phone, tap the spot; the circle stays up behind the confirm box. The confirm box lets you choose **Small** (4 tiles) or **Wide** (7 tiles), which costs more.
 - **From a person (easier on a phone):** tap a person or house, then **⚡ Power** in their panel. It lists every power that fits them right now; Medicine only shows for someone who is sick, Scholarship only for a child, and so on.
 
@@ -222,7 +222,7 @@ Every power in normal play **helps**. Harmful powers (rain, flood, making people
 | ⛑️ Medical mission | ✨8 small, ✨16 wide | Put up a tent where you choose, open 8 AM to 4 PM (tomorrow if it is past 2 PM). People near it walk there, the sick first: the sick are treated and the children dewormed. People at work do not come |
 | 🧹 Clean-up drive | ✨4 small, ✨8 wide | Aim at a stretch of the estero. The trash shrinks (the News says how many kilos), the water is drawn clean on the map for 30 days, and the families near it have 40% fewer diarrhea and dengue cases. In the first two days neighbours volunteer on the bank, and two volunteers become friends |
 
-> **Tip:** click a **house** with Medicine or Hospital care and it picks the sickest person inside.
+> **Tip:** tap a **house** with Medicine or Hospital care and it picks the sickest person inside.
 
 ### Community (I)
 | Power | Cost | Effect |
@@ -230,7 +230,7 @@ Every power in normal play **helps**. Harmful powers (rain, flood, making people
 | 🔨 Fix the house | ✨3 tarp, ✨8 yero, ✨16 concrete block | Choose the material. Tarp patches the house; yero is a new roof and repairs (no more leaks, so fewer coughs and colds); block builds concrete walls. For a homeless family it is the shack: tap an empty lot, and the better the material the more it costs. The 🏗 button on their panel is a shortcut into this |
 | 🏗 Build a shack | the family's money, then about ✨1 per ₱350 it is short | A button on a homeless family's panel (they sleep under the bridge, which is labelled on the map). Tap an empty lot; the shack goes up in about a day and the family moves in. Free of Grace in sandbox mode |
 | 🎒 Scholarship | ✨6 | A child aged 5–17 stays in school until 18 and can't drop out to work. Brings a dropout back, plus ₱1,000 for supplies |
-| 🎉 Hold a fiesta | ✨5 | Click the **host** family. A party on the court tonight (or tomorrow, if it's past 4 PM). The host pays up to 30% of its money (₱1,500 at most) and gains standing; at the end the guests make friends, and some go to work tired the next day (+1 Trust) |
+| 🎉 Hold a fiesta | ✨5 | Tap the **host** family. A party on the court tonight (or tomorrow, if it's past 4 PM). The host pays up to 30% of its money (₱1,500 at most) and gains standing; at the end the guests make friends, and some go to work tired the next day (+1 Trust) |
 | 🔦 Tanod patrol | ✨5 | The tanods walk the lanes at night and the lamps and curtains get mended: fewer peepers and thefts for 10 days |
 
 ### Economy (T)
@@ -249,7 +249,7 @@ Every power in normal play **helps**. Harmful powers (rain, flood, making people
 
 ### Whispers 💬 (B): steer one person's day
 
-Powers change conditions: rice, money, roofs. **Whispers** steer a person. Tap someone, then **💬 Whisper** in their panel (or the ⚡ list, or press **B**; on a computer you can also **right-click** the map with someone selected). They are free: no Grace. But a resident can say no.
+Powers change conditions: rice, money, roofs. **Whispers** steer a person. Tap someone, then **💬 Whisper** in their panel (or the ⚡ list, or press **B**; on a phone, tap a place with someone selected and choose **Send … here**; on a computer, **right-click** the map). They are free: no Grace. But a resident can say no.
 
 | Whisper | What it does |
 |---|---|
@@ -525,6 +525,19 @@ Menu → **Settings**:
 ---
 
 ## 13. Controls
+
+On a phone or tablet:
+
+| Gesture | Action |
+|---|---|
+| Tap a person or a house | Open their panel |
+| Tap the same person again | Follow them |
+| Pick a power, then tap the map | Use it there (the ✕ at the top cancels) |
+| Select a person, then tap a place | A button offers to send them there |
+| Drag | Move the camera |
+| Pinch | Zoom |
+
+On a computer:
 
 | Key | Action |
 |---|---|

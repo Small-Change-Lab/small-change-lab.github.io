@@ -187,3 +187,43 @@
     padding: 8px 6px;
   }
 }
+
+/* "Again" and "Send Ramon here": a button over the free part of the map for a few seconds (phone.js nudgeOpen) */
+#nudge {
+  position: fixed;
+  z-index: 27;
+  display: flex;
+  align-items: stretch;
+  width: max-content;
+  transform: translateX(-50%);
+  border: 2px solid var(--ol);
+  border-radius: 4px;
+  background: var(--papel);
+  color: var(--ink);
+}
+#nudge[hidden] {
+  display: none;
+}
+#nudge .ngo {
+  min-height: 44px;
+  min-width: 0;
+  padding: 3px 12px;
+  border: 0;
+  background: var(--accent);
+  color: var(--tinta);
+  font-size: 13px;
+  text-align: left;
+}
+#nudge .ngo small {
+  font-size: 11.5px;
+}
+#nudge .ibtn.x {
+  flex: none;
+  width: 44px;
+  height: auto;
+  border: 0;
+}
+body.nudging #toast {
+  top: auto;
+  bottom: var(--nudge-top);
+}
