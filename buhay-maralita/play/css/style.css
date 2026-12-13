@@ -2628,6 +2628,10 @@ body.insp-open:not(.mm-off) #insp {
   color: var(--tinta);
   border-color: var(--accent);
 }
+.chips button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
 .popcard {
   position: fixed;
   z-index: 26;
