@@ -84,7 +84,7 @@ Pick a locked choice, or tap **Full game** on the title screen, to see the offer
 **Top bar (left to right):**
 - **☰ Menu:** save/load, settings, research, controls.
 - **Day and clock:** each day runs from 6:30 AM.
-- **Speed:** ⏸ pause, 1×, 5×, 20×, 60×.
+- **Speed:** ⏸ pause, 1×, 5×, 20×, 60×. At 1× an hour takes 12 seconds and a day about 5 minutes; at 5× a day takes about a minute.
 - **⏭ Skip:** jump a day, week, month or year (see [section 10](#10-skipping-time)).
 - **✨ Grace** and **🤝 Trust:** your two resources. Tap or hover for the exact numbers.
 - **📰 Paper:** the morning paper. The button pulses when a new edition is waiting.
@@ -415,7 +415,7 @@ Every family has a **class**, shown in its family panel. It follows the income c
 11. Read the morning paper each day. Look for **Because of you**.
 
 ### Week 2: the rhythm
-12. Find a speed that suits you: **5×** for normal play, **20×** when nothing is happening. The game slows itself when a request arrives.
+12. Find a speed that suits you: **1×** while you read and choose, **5×** for a calm day, **20×** when nothing is happening. The game slows itself when a request arrives.
 13. Check **🤝 Trust**. If it's rising, your Grace will too.
 14. Watch for **envy**: big help to one family can start gossip next door. A **make-peace** card (✨4) is cheap and earns Trust.
 
