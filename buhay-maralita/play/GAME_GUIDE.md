@@ -393,6 +393,7 @@ Every family has a **class**, shown in its family panel. It follows the income c
 - **Leaving alone:** a young adult with a steady call-center job may move out on their own, closer to work.
 - **New families:** an empty house gets a new family within 10–40 days, usually poor newcomers from the provinces or another barangay. The barangay never empties.
 - **Families who left:** **Data → The departed** lists every family that is gone and why: moved up and out, everyone died, children taken in by neighbours, or children taken by DSWD. It names the family that took the children in, and the family someone came from when they moved out alone.
+- **The family card:** when a family of your home purok rises out of poverty (two months above the line), or moves out for good, a card opens with the family together: how they came, how they are now, what you did for them, the goals they reached, and their own words. Only what really happened is on it. Share it, or open it again: from the house panel while they live here, from **Data → The departed** once they have left. After a skip, the cards are in the summary.
 
 ---
 

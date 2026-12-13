@@ -4677,6 +4677,43 @@ body button.gl:focus-visible {
   color: var(--faint);
   margin-top: 4px;
 }
+.fam-pic {
+  display: block;
+  width: 100%;
+  height: 118px;
+  margin: 6px 0 4px;
+  border: 2px solid var(--ol);
+  border-radius: 4px;
+}
+@media (max-height: 460px) {
+  .fam-pic {
+    height: 84px;
+  }
+}
+.fam-cmp {
+  display: grid;
+  grid-template-columns: auto 1fr 1fr;
+  gap: 4px 12px;
+  margin: 8px 0;
+  font-size: 12.5px;
+}
+.fam-cmp.one {
+  grid-template-columns: auto 1fr;
+}
+.fam-cmp span,
+.fam-cmp em {
+  color: var(--muted);
+  font-style: normal;
+}
+.fam-cmp b {
+  font-weight: 400;
+}
+.fam-cmp b.now {
+  font-weight: 700;
+}
+p.pc-q.fam-q {
+  margin: 12px 0;
+}
 .pc-ach {
   font-size: 12.5px;
   line-height: 1.45;
