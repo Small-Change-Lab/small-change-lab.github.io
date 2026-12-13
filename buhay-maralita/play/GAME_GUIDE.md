@@ -91,7 +91,7 @@ Pick a locked choice, or tap **Full game** on the title screen, to see the offer
 - **Community stats:** 👥 population, 🍚 short on food, 🤒 sick, ✝ died. Tap any of them to see who.
 
 **Left rail:**
-- 👥 **Residents:** everyone, grouped by family. Search by name and filter (sick, hungry, thin or stunted, children, elders).
+- 👥 **Residents:** everyone, grouped by family. Search by name and filter (sick, hungry, thin or stunted, children, elders). Each row has **⚡** (use a power on them) and **💬** (whisper to them).
 - 📊 **Data:** community indicators and their history, each compared to Philippine survey figures.
 - 📜 **News:** the event log, filterable (income, spending, crime, health, story).
 - 📚 **Research:** every source behind the numbers, plus the Filipino word list.
@@ -194,6 +194,7 @@ Each card shows:
 
 Powers act without being asked. There are two ways to use one:
 - **From the bar:** open a tray from the bottom bar, pick a power, then tap a house or person on the map. **Time stops while you aim**, so nobody walks away from your finger; it starts again when you cast or cancel. On a phone, an **↻ Again** button then offers the same power for a few seconds. Global powers fire straight away.
+- **From the list:** with a power in hand, tap a person or a family in **👥 Residents** instead of the map. Those it fits are outlined and the rest are dimmed. On a phone, the **👥 List** button in the bar opens the list. A whisper's **Go here** works the same way.
 - **On the ground:** some powers (⛑️ Medical mission, 🧹 Clean-up, 🧱 Sandbag the estero) go where you point. Pick one and any spot of the map can be aimed at: a green ✓ and a circle show how far it reaches, a red ✕ means it cannot go there. On a phone, tap the spot; the circle stays up behind the confirm box. The confirm box lets you choose **Small** (4 tiles) or **Wide** (7 tiles), which costs more.
 - **From a person (easier on a phone):** tap a person or house, then **⚡ Power** in their panel. It lists every power that fits them right now; Medicine only shows for someone who is sick, Scholarship only for a child, and so on.
 

@@ -77,7 +77,8 @@
 
 @media (max-height: 620px), (max-width: 760px) {
   /* choosing a target: the map, the bar at the top, zoom and the minimap; nothing else */
-  body:is(.aiming, .aim-after) :is(#insp, #tray, #toolbar, #cats, #chron, #toasts, #rail, #skipMenu, #banner, .drawer),
+  body:is(.aiming, .aim-after) :is(#insp, #tray, #toolbar, #cats, #chron, #toasts, #rail, #skipMenu, #banner),
+  body:is(.aiming:not(.aim-list), .aim-after) .drawer,
   /* one panel at a time: the person's panel waits under the others and comes back when they close */
   body:is(.tray-open, .chron-open, .drawer-open, .wh-open, .follow-min) #insp {
     visibility: hidden !important;
@@ -99,6 +100,13 @@
   }
   #armed .aimuse {
     display: block;
+  }
+  /* the list as the target: under the bar, without its own title (list-aim.js) */
+  body.aim-list .drawer.open {
+    top: calc(var(--hud-h) + var(--sat) + 10px + var(--aim-h, 50px));
+  }
+  body.aim-list .drawer :is(.dh, #popLine) {
+    display: none;
   }
   #armed .ibtn.x {
     width: 44px;

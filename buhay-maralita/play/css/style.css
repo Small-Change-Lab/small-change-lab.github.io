@@ -912,6 +912,66 @@ button.primary {
   border-color: var(--accent);
   background: var(--sel);
 }
+/* ⚡ and 💬 at the end of a row, and the rows while a power or a whisper waits for a target (list-aim.js) */
+.mline {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  min-width: 0;
+}
+.mline .mrow {
+  flex: 1;
+}
+.mact {
+  display: flex;
+  flex: none;
+}
+.mact button {
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 0;
+  border-radius: 4px;
+  background: transparent;
+  font-size: 15px;
+}
+.mact button:hover {
+  background: var(--sel);
+}
+body.aiming .mact {
+  display: none;
+}
+.fam .aim-no {
+  opacity: 0.45;
+}
+.mline.aim-ok .mrow {
+  border-color: var(--good);
+}
+.famhead .aimwarn {
+  color: var(--bad);
+  font-weight: 600;
+}
+#armed .aimlist {
+  flex: none;
+  min-height: 40px;
+  padding: 0 12px;
+  border: 2px solid var(--ol);
+  border-radius: 4px;
+  background: var(--papel);
+  color: var(--tinta);
+  font-weight: 700;
+  font-size: 12.5px;
+}
+@media (min-height: 621px) and (min-width: 761px) {
+  /* the open list is the target itself: the bar moves out from under it and needs no button for it */
+  body.drawer-open #armed {
+    left: calc(50% + 130px);
+    max-width: calc(100vw - 640px);
+  }
+  body:has(#dr-people.open) #armed .aimlist {
+    display: none;
+  }
+}
 .mini {
   width: 34px;
   height: 34px;
